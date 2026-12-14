@@ -1,0 +1,133 @@
+{
+  "bootstrap_replicates": {
+    "deepswe_v1_1": 10000,
+    "swe_bench_costed_acceptance": 1000,
+    "swe_bench_verified": 1000,
+    "terminal_bench_2_0": 1000
+  },
+  "claimeval_version": "1.1.0",
+  "datasets": {
+    "deepswe_v1_1": {
+      "attempts_per_task_configuration": 4,
+      "repositories": 28,
+      "run_source": "https://github.com/agencyenterprise/coding-agent-cost-bench/tree/065578016d9d57f2ba006cac5056d9ebac69977a",
+      "run_source_commit": "065578016d9d57f2ba006cac5056d9ebac69977a",
+      "task_metadata_sha256": "bae967f6472943564c3fc5232fba3c8e0ac465c1be5ccf9dd4895d4ee9df6242",
+      "task_metadata_source": "https://deepswe.datacurve.ai/artifacts/v1.1/tasks.json",
+      "tasks": 33
+    },
+    "swe_bench_costed_subset": {
+      "note": "Per-task costs are available only for this subset; keep it separate from the 135-submission accuracy panel.",
+      "source": "https://github.com/SWE-bench/experiments/tree/40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+      "source_commit": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+      "submissions": 38,
+      "tasks": 500
+    },
+    "swe_bench_verified": {
+      "repositories": 12,
+      "source": "https://github.com/SWE-bench/experiments/tree/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified",
+      "source_commit": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+      "submissions": 135,
+      "tasks": 500
+    },
+    "terminal_bench_2_0": {
+      "leaderboard_source": "https://huggingface.co/datasets/harborframework/terminal-bench-2-leaderboard/tree/572b2614be2c0cb2527e14f5b1e4026f1072e6c1",
+      "submissions": 58,
+      "suite_commit": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "task_categories": 16,
+      "task_metadata_source": "https://huggingface.co/datasets/harborframework/terminal-bench-2.0",
+      "tasks": 89,
+      "trials": 26255
+    }
+  },
+  "files": {
+    "claimeval-map.json": {
+      "bytes": 149,
+      "sha256": "0d5823d3e3aa499295c9c884b251b5929e7be62e5e8c9de5142c6b788f78281e"
+    },
+    "deepswe-glm-opus-per-run.csv": {
+      "bytes": 68868,
+      "sha256": "6c7b3ee487f2ecfdb77c33f11a5b8d3d414505d544cfbeeeff7cfa03a31831f8"
+    },
+    "deepswe-kimi-per-run.csv": {
+      "bytes": 49794,
+      "sha256": "4bd281031ac26c4bd51007e78a3d18ed7c181d247224af37480bc995769afe8a"
+    },
+    "deepswe-labels.json": {
+      "bytes": 1666,
+      "sha256": "bf464c35d8a4a41630c66cac40541255ddc9a515e277404e27caf19b2dd4666d"
+    },
+    "deepswe-tasks-v1.1.json": {
+      "bytes": 57634,
+      "sha256": "bae967f6472943564c3fc5232fba3c8e0ac465c1be5ccf9dd4895d4ee9df6242"
+    },
+    "deepswe-weights.json": {
+      "bytes": 23,
+      "sha256": "0b79d99eefc4b29ed77a2acf2b515ea254a3faa00782bf44616fc92c56e311ff"
+    },
+    "prepare_deepswe.py": {
+      "bytes": 3043,
+      "sha256": "8de4f4020cbfc987a6ed65a26f24d6b32d841d5a7f16e1e46f09f6155caaabc5"
+    },
+    "swe-bench-costed-runs.jsonl": {
+      "bytes": 3568389,
+      "sha256": "dcd9ca0d5e1dc934ddd3fbb7917495380471cd1b7a697396a1a537f6f15b0574"
+    },
+    "swe-bench-equal-repository-weights.json": {
+      "bytes": 588,
+      "sha256": "456df479c04fa42cab2adb9b3a1f5cf8a59103d24a4ebead3ea2506091ca1f78"
+    },
+    "swe-bench-map.json": {
+      "bytes": 149,
+      "sha256": "0d5823d3e3aa499295c9c884b251b5929e7be62e5e8c9de5142c6b788f78281e"
+    },
+    "swe-bench-repository-labels.json": {
+      "bytes": 26075,
+      "sha256": "f14ca4f881af0ef9356ae2418ff0ec618ebaae6e393e2110a1cc2bed832868b6"
+    },
+    "swe-bench-task-prevalence-weights.json": {
+      "bytes": 418,
+      "sha256": "6338aaf2dcd386b57ab0b7577d3f2566bd259d20690f9fecce596f2f341616cc"
+    },
+    "swe-bench-verified-runs.jsonl": {
+      "bytes": 11426876,
+      "sha256": "9fdbd5a79918c6d115e141805171bb8cc3cb0ec89ef5aa88c4a906ddb0df6232"
+    },
+    "terminal-bench-2.0-equal-category-weights.json": {
+      "bytes": 452,
+      "sha256": "c93eb35be7461d8cb68afb6951b586fd3f1ae62ad98272dbafe8f777937385f0"
+    },
+    "terminal-bench-2.0-labels.json": {
+      "bytes": 3873,
+      "sha256": "7b83f6bd9859194ed770c915ca4187d5e719553f06bb84cb9e9434e110edbd0b"
+    },
+    "terminal-bench-2.0-map.json": {
+      "bytes": 149,
+      "sha256": "0d5823d3e3aa499295c9c884b251b5929e7be62e5e8c9de5142c6b788f78281e"
+    },
+    "terminal-bench-2.0-runs.jsonl": {
+      "bytes": 4360904,
+      "sha256": "4a6d5fcff15da24116f7dfc10b1465276b19f382a17e15b894d5c2245a6a182c"
+    },
+    "terminal-bench-2.0-task-prevalence-weights.json": {
+      "bytes": 662,
+      "sha256": "d78b58a4dcaa59fd1846cae4c867b15b19cddce9880504536c088090c0d9fa18"
+    }
+  },
+  "random_seeds": {
+    "deepswe_v1_1": 0,
+    "swe_bench_costed_acceptance": 4305,
+    "swe_bench_equal_repository": 3303,
+    "swe_bench_task_prevalence": 3302,
+    "terminal_bench_equal_category": 1104,
+    "terminal_bench_task_prevalence": 1103
+  },
+  "resampling_modes": {
+    "deepswe_v1_1_workload": "cluster_t (repository clusters; four attempts per task/configuration)",
+    "swe_bench_costed_acceptance": "task",
+    "swe_bench_verified_workload": "task (conditional on the fixed set of 12 repositories)",
+    "terminal_bench_2_0_workload": "task"
+  },
+  "schema_version": 1,
+  "snapshot_date": "2026-12-14"
+}

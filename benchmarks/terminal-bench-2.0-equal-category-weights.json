@@ -1,0 +1,18 @@
+{
+  "data-processing": 0.0625,
+  "data-querying": 0.0625,
+  "data-science": 0.0625,
+  "debugging": 0.0625,
+  "file-operations": 0.0625,
+  "games": 0.0625,
+  "machine-learning": 0.0625,
+  "mathematics": 0.0625,
+  "model-training": 0.0625,
+  "optimization": 0.0625,
+  "personal-assistant": 0.0625,
+  "scientific-computing": 0.0625,
+  "security": 0.0625,
+  "software-engineering": 0.0625,
+  "system-administration": 0.0625,
+  "video-processing": 0.0625
+}

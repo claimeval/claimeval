@@ -34,6 +34,24 @@ from .stats.cost_axis import diagnose_cost_axis, format_diagnosis
 # Analysis, claims & reporting
 from .analysis.claims import Claim, evaluate_claims
 from .analysis.report import analyze, format_report, headline
+from .analysis.workload import (
+    RoutePolicy,
+    check_evidence_freshness,
+    compare_categories,
+    compare_workload,
+    evaluate_accepted_outcomes,
+    evidence_document,
+    export_evidence,
+    join_task_labels,
+    markdown_receipt,
+    recommend_configuration,
+    predict_text_categories,
+    sensitivity_analysis,
+    suggest_followup_design,
+    validate_category_policy,
+    workload_tipping_points,
+    train_text_classifier,
+)
 
 # Simulation & coverage validation
 from .sim.simulate import make_population, population_truth, sample_dataset, simulate
@@ -57,7 +75,7 @@ sys.modules["claimeval.report"] = analysis.report
 sys.modules["claimeval.simulate"] = import_module(".sim.simulate", __name__)
 sys.modules["claimeval.coverage"] = import_module(".sim.coverage", __name__)
 
-__version__ = "1.0.2"
+__version__ = "1.1.0"
 
 __all__ = [
     "core",
@@ -77,6 +95,22 @@ __all__ = [
     "analyze",
     "headline",
     "format_report",
+    "RoutePolicy",
+    "check_evidence_freshness",
+    "compare_categories",
+    "compare_workload",
+    "evaluate_accepted_outcomes",
+    "evidence_document",
+    "export_evidence",
+    "join_task_labels",
+    "markdown_receipt",
+    "recommend_configuration",
+    "predict_text_categories",
+    "sensitivity_analysis",
+    "suggest_followup_design",
+    "validate_category_policy",
+    "workload_tipping_points",
+    "train_text_classifier",
     "hierarchical_bootstrap",
     "BootstrapResult",
     "variance_decomposition",

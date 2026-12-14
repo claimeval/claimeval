@@ -1,0 +1,18 @@
+{
+  "data-processing": 0.0449438202247191,
+  "data-querying": 0.011235955056179775,
+  "data-science": 0.0898876404494382,
+  "debugging": 0.056179775280898875,
+  "file-operations": 0.056179775280898875,
+  "games": 0.011235955056179775,
+  "machine-learning": 0.033707865168539325,
+  "mathematics": 0.0449438202247191,
+  "model-training": 0.0449438202247191,
+  "optimization": 0.011235955056179775,
+  "personal-assistant": 0.011235955056179775,
+  "scientific-computing": 0.0898876404494382,
+  "security": 0.0898876404494382,
+  "software-engineering": 0.29213483146067415,
+  "system-administration": 0.10112359550561797,
+  "video-processing": 0.011235955056179775
+}

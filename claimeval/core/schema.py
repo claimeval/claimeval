@@ -24,6 +24,12 @@ class Rollout:
     success: float  # 1.0/0.0, or a continuous score in [0, 1]
     cost: float  # USD or another nonnegative resource measure; NaN means unavailable
     group: str = ""  # cluster the task belongs to: repo, domain, source dataset
+    latency_seconds: float = float("nan")
+    classification_cost: float = 0.0
+    verification_cost: float = 0.0
+    retry_cost: float = 0.0
+    escalation_cost: float = 0.0
+    accepted: bool | None = None
 
     def __post_init__(self):
         try:
@@ -41,6 +47,15 @@ class Rollout:
         # source formats that use it as a missing-cost sentinel.
         if np.isinf(cost) or cost < 0:
             raise ValueError(f"cost must be nonnegative or NaN when unavailable, got {self.cost!r}")
+
+        latency = float(self.latency_seconds)
+        if np.isinf(latency) or latency < 0:
+            raise ValueError("latency_seconds must be nonnegative or NaN when unavailable")
+        object.__setattr__(self, "latency_seconds", latency)
+        for name in ("classification_cost", "verification_cost", "retry_cost", "escalation_cost"):
+            value = float(getattr(self, name))
+            if not np.isfinite(value) or value < 0:
+                raise ValueError(f"{name} must be a finite nonnegative number")
 
         # no group given -> each task is its own cluster, and group-level
         # resampling degenerates to task-level resampling
@@ -82,7 +97,7 @@ class RolloutSet:
             np.flatnonzero(self.task_group == g) for g in range(len(self.groups))
         ]
 
-        cells: dict[tuple[int, int], list[tuple[float, float]]] = {}
+        cells: dict[tuple[int, int], list[tuple]] = {}
         seen: set[tuple[str, str, str]] = set()
         dupes = 0
         for r in rollouts:
@@ -90,7 +105,11 @@ class RolloutSet:
             if key in seen:
                 dupes += 1
             seen.add(key)
-            cells.setdefault((ci[r.config], ti[r.task]), []).append((r.success, r.cost))
+            cells.setdefault((ci[r.config], ti[r.task]), []).append((
+                r.success, r.cost, r.latency_seconds, r.classification_cost,
+                r.verification_cost, r.retry_cost, r.escalation_cost,
+                np.nan if r.accepted is None else float(r.accepted),
+            ))
         if dupes:
             warnings.warn(
                 f"{dupes} duplicate (config, task, seed) keys; kept as distinct seeds",
@@ -105,10 +124,16 @@ class RolloutSet:
 
         self.success = np.full((n_c, n_t, self.max_seeds), np.nan)
         self.cost = np.full((n_c, n_t, self.max_seeds), np.nan)
+        self.latency_seconds = np.full((n_c, n_t, self.max_seeds), np.nan)
+        self.component_costs = np.zeros((n_c, n_t, self.max_seeds, 4), dtype=float)
+        self.accepted = np.full((n_c, n_t, self.max_seeds), np.nan)
         for (c, t), vals in cells.items():
             arr = np.asarray(vals, dtype=float)
             self.success[c, t, : len(vals)] = arr[:, 0]
             self.cost[c, t, : len(vals)] = arr[:, 1]
+            self.latency_seconds[c, t, : len(vals)] = arr[:, 2]
+            self.component_costs[c, t, : len(vals), :] = arr[:, 3:7]
+            self.accepted[c, t, : len(vals)] = arr[:, 7]
 
         # Preserve the distinction between an unobserved cell and an observed
         # one in counts/coverage, but count it as failure in accuracy metrics.
@@ -200,6 +225,14 @@ class RolloutSet:
         with np.errstate(divide="ignore", invalid="ignore"):
             return np.where(acc > 0, cost / acc, np.inf)
 
+    def total_cost(self) -> np.ndarray:
+        """Per-run base cost plus explicitly reported routing/verification costs.
+
+        `cost` is the agent-run cost and must exclude the four component costs
+        when those are provided, to avoid double counting.
+        """
+        return self.cost + self.component_costs.sum(axis=-1)
+
     def subsample_seeds(self, k: int, rng: np.random.Generator) -> "RolloutSet":
         """Draw k seeds per cell without replacement (for seed-count curves)."""
         out: list[Rollout] = []
@@ -223,6 +256,13 @@ class RolloutSet:
                             success=float(self.success[c, t, s]),
                             cost=float(self.cost[c, t, s]),
                             group=self.groups[self.task_group[t]],
+                            latency_seconds=float(self.latency_seconds[c, t, s]),
+                            classification_cost=float(self.component_costs[c, t, s, 0]),
+                            verification_cost=float(self.component_costs[c, t, s, 1]),
+                            retry_cost=float(self.component_costs[c, t, s, 2]),
+                            escalation_cost=float(self.component_costs[c, t, s, 3]),
+                            accepted=(None if not np.isfinite(self.accepted[c, t, s]) else
+                                      bool(self.accepted[c, t, s])),
                         )
                     )
         return RolloutSet(out)
