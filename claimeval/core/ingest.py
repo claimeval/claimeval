@@ -25,6 +25,7 @@ ALIASES: dict[str, tuple[str, ...]] = {
     "config": ("agent_name", "agent", "scaffold", "harness", "model_name", "model", "config", "run_name"),
     "seed": ("seed", "run_id", "rollout_id", "attempt", "trial", "repeat"),
     "benchmark": ("benchmark", "benchmark_name", "dataset", "suite"),
+    "latency": ("latency_seconds", "duration_seconds", "runtime_seconds", "latency"),
 }
 
 _TRUTHY = {"true", "yes", "pass", "passed", "resolved", "success", "1"}
@@ -40,6 +41,13 @@ class FieldMap:
     success: str = ""
     cost: str = ""
     seed: str = ""
+    group: str = ""
+    latency: str = ""
+    classification_cost: str = ""
+    verification_cost: str = ""
+    retry_cost: str = ""
+    escalation_cost: str = ""
+    accepted: str = ""
 
     @classmethod
     def from_dict(cls, d: dict) -> "FieldMap":
@@ -50,6 +58,13 @@ class FieldMap:
             success=d.get("success", ""),
             cost=d.get("cost", ""),
             seed=d.get("seed", ""),
+            group=d.get("group", ""),
+            latency=d.get("latency", ""),
+            classification_cost=d.get("classification_cost", ""),
+            verification_cost=d.get("verification_cost", ""),
+            retry_cost=d.get("retry_cost", ""),
+            escalation_cost=d.get("escalation_cost", ""),
+            accepted=d.get("accepted", ""),
         )
 
 
@@ -136,7 +151,8 @@ def guess_map(keys: Counter) -> FieldMap:
     if model and harness:
         cfg = [harness, model]
     task = pick("task") or ("_key" if "_key" in present else "")
-    return FieldMap(config=cfg, task=task, success=pick("success"), cost=pick("cost"), seed=pick("seed"))
+    return FieldMap(config=cfg, task=task, success=pick("success"), cost=pick("cost"), seed=pick("seed"),
+                    latency=pick("latency"))
 
 
 def _as_success(v: Any) -> float | None:
@@ -199,7 +215,31 @@ def load(path: str | Path, fmap: FieldMap, strict: bool = False) -> tuple[Rollou
             seed = str(seq[key])
             seq[key] += 1
 
-        rolls.append(Rollout(cfg, str(task), seed, succ, cost))
+        def optional_number(path: str, default: float) -> float:
+            if not path or rec.get(path) is None:
+                return default
+            try:
+                return float(rec[path])
+            except (TypeError, ValueError):
+                raise ValueError(f"invalid numeric value for {path}: {rec[path]!r}")
+
+        group = str(rec.get(fmap.group, "")) if fmap.group else ""
+        accepted = _as_success(rec.get(fmap.accepted)) if fmap.accepted else None
+        if accepted is not None and accepted not in (0.0, 1.0):
+            dropped["invalid_accepted"] += 1
+            continue
+        try:
+            rolls.append(Rollout(
+                cfg, str(task), seed, succ, cost, group=group,
+                latency_seconds=optional_number(fmap.latency, float("nan")),
+                classification_cost=optional_number(fmap.classification_cost, 0.0),
+                verification_cost=optional_number(fmap.verification_cost, 0.0),
+                retry_cost=optional_number(fmap.retry_cost, 0.0),
+                escalation_cost=optional_number(fmap.escalation_cost, 0.0),
+                accepted=None if accepted is None else bool(accepted),
+            ))
+        except ValueError:
+            dropped["invalid_optional_metric"] += 1
 
     if strict and dropped:
         raise ValueError(f"dropped records: {dict(dropped)}")

@@ -132,7 +132,13 @@ def tau2(files, use_user_cost: bool = False) -> tuple[RolloutSet, dict]:
         for s in sims:
             rew = (s.get("reward_info") or {}).get("reward")
             if rew is None:
-                continue
+                termination = s.get("termination_reason") or s.get("termination")
+                if termination == "infrastructure_error":
+                    # τ² leaderboard scoring counts infrastructure failures as
+                    # failed trials; keep the observed failure in the sample.
+                    rew = 0.0
+                else:
+                    continue
             c = (s.get("agent_cost") or 0.0) + (s.get("user_cost") or 0.0 if use_user_cost else 0.0)
             costs.append(c)
             file_rolls.append(Rollout(name, str(s.get("task_id")), str(s.get("trial")), float(rew), float(c)))

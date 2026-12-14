@@ -1,0 +1,1847 @@
+{
+  "accuracy_margin": 0.02,
+  "categories": [
+    {
+      "category": "airline",
+      "clustered": true,
+      "clusters": 1,
+      "cost_comparable": false,
+      "coverage": {
+        "claude-3-7-sonnet_anthropic_2024-06-20": 1.0,
+        "claude-opus-4-5_sierra_2026-02-26": 1.0,
+        "claude-sonnet-4-5_sierra_2026-02-26": 1.0,
+        "glm-5-think_sierra_2026-03-02": 1.0,
+        "gpt-4-1-mini_openai_2024-06-20": 1.0,
+        "gpt-4-1_openai_2024-06-20": 1.0,
+        "gpt-5-2-none_sierra_2026-02-26": 1.0,
+        "gpt-5-2_sierra_2026-02-26": 1.0,
+        "gpt-5_sierra_2025-08-09": 1.0,
+        "o4-mini_openai_2024-06-20": 1.0,
+        "qwen3-max_qwen_2025-10-30": 1.0,
+        "qwen3-max_qwen_2026-01-23": 1.0,
+        "qwen3.5-397b-a17b-think_sierra_2026-03-02": 1.0,
+        "toolorchestra_nvidia_2025-12-02": 1.0
+      },
+      "resampling": "task",
+      "tasks": 50,
+      "weight": 0.3333333333333333
+    },
+    {
+      "category": "retail",
+      "clustered": true,
+      "clusters": 1,
+      "cost_comparable": false,
+      "coverage": {
+        "claude-3-7-sonnet_anthropic_2024-06-20": 1.0,
+        "claude-opus-4-5_sierra_2026-02-26": 1.0,
+        "claude-sonnet-4-5_sierra_2026-02-26": 1.0,
+        "glm-5-think_sierra_2026-03-02": 1.0,
+        "gpt-4-1-mini_openai_2024-06-20": 1.0,
+        "gpt-4-1_openai_2024-06-20": 1.0,
+        "gpt-5-2-none_sierra_2026-02-26": 1.0,
+        "gpt-5-2_sierra_2026-02-26": 1.0,
+        "gpt-5_sierra_2025-08-09": 1.0,
+        "o4-mini_openai_2024-06-20": 1.0,
+        "qwen3-max_qwen_2025-10-30": 1.0,
+        "qwen3-max_qwen_2026-01-23": 1.0,
+        "qwen3.5-397b-a17b-think_sierra_2026-03-02": 1.0,
+        "toolorchestra_nvidia_2025-12-02": 1.0
+      },
+      "resampling": "task",
+      "tasks": 114,
+      "weight": 0.3333333333333333
+    },
+    {
+      "category": "telecom",
+      "clustered": true,
+      "clusters": 1,
+      "cost_comparable": false,
+      "coverage": {
+        "claude-3-7-sonnet_anthropic_2024-06-20": 1.0,
+        "claude-opus-4-5_sierra_2026-02-26": 1.0,
+        "claude-sonnet-4-5_sierra_2026-02-26": 1.0,
+        "glm-5-think_sierra_2026-03-02": 1.0,
+        "gpt-4-1-mini_openai_2024-06-20": 1.0,
+        "gpt-4-1_openai_2024-06-20": 1.0,
+        "gpt-5-2-none_sierra_2026-02-26": 1.0,
+        "gpt-5-2_sierra_2026-02-26": 1.0,
+        "gpt-5_sierra_2025-08-09": 1.0,
+        "o4-mini_openai_2024-06-20": 1.0,
+        "qwen3-max_qwen_2025-10-30": 1.0,
+        "qwen3-max_qwen_2026-01-23": 1.0,
+        "qwen3.5-397b-a17b-think_sierra_2026-03-02": 1.0,
+        "toolorchestra_nvidia_2025-12-02": 1.0
+      },
+      "resampling": "task",
+      "tasks": 114,
+      "weight": 0.3333333333333333
+    }
+  ],
+  "cluster_draw_strategy": "independent_disjoint",
+  "comparisons": [
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.3176381578947368,
+        -0.20297222222222217
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "claude-opus-4-5_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.25953216374269006,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.22561695906432735,
+        -0.11859941520467832
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "claude-sonnet-4-5_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.17055555555555557,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.2731315789473684,
+        -0.1613669590643275
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "glm-5-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.21652046783625734,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.010581140350877085,
+        0.10456725146198834
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.993,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-4-1-mini_openai_2024-06-20",
+      "right_support": 0.007,
+      "right_within_margin_support": 0.055,
+      "score_gap": 0.059005847953216395,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.0034057017543860555,
+        0.0919883040935672
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.966,
+      "left_within_margin_support": 0.993,
+      "right": "gpt-4-1_openai_2024-06-20",
+      "right_support": 0.034,
+      "right_within_margin_support": 0.177,
+      "score_gap": 0.04578947368421049,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.16131798245614043,
+        -0.05431286549707608
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5-2-none_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.10532163742690048,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.3114985380116959,
+        -0.1945263157894737
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5-2_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.25400584795321623,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.2621988304093567,
+        -0.14861549707602345
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5_sierra_2025-08-09",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.20614035087719285,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.030441520467836228,
+        0.06600950292397657
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.744,
+      "left_within_margin_support": 0.928,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.256,
+      "right_within_margin_support": 0.543,
+      "score_gap": 0.01824561403508773,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.2682529239766082,
+        -0.16151681286549716
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.2140058479532163,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.28412719298245614,
+        -0.1721608187134502
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.22853801169590637,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.3476323099415204,
+        -0.2238201754385965
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.28555555555555556,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.24329385964912278,
+        -0.09300877192982457
+      ],
+      "left": "claude-3-7-sonnet_anthropic_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.16912280701754379,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.055804824561403545,
+        0.12392616959064326
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "claude-sonnet-4-5_sierra_2026-02-26",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.08897660818713449,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.01616959064327494,
+        0.07067763157894733
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.999,
+      "left_within_margin_support": 1.0,
+      "right": "glm-5-think_sierra_2026-03-02",
+      "right_support": 0.001,
+      "right_within_margin_support": 0.054,
+      "score_gap": 0.04301169590643272,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.2685913742690059,
+        0.36761111111111106
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-4-1-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.31853801169590645,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.2532953216374269,
+        0.3607317251461989
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-4-1_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.30532163742690055,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.12277046783625718,
+        0.18599853801169589
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-5-2-none_sierra_2026-02-26",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.15421052631578958,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.02023684210526313,
+        0.033479532163742665
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.644,
+      "left_within_margin_support": 0.974,
+      "right": "gpt-5-2_sierra_2026-02-26",
+      "right_support": 0.355,
+      "right_within_margin_support": 0.845,
+      "score_gap": 0.0055263157894738235,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.01657383040935681,
+        0.09300438596491221
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.996,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-5_sierra_2025-08-09",
+      "right_support": 0.004,
+      "right_within_margin_support": 0.039,
+      "score_gap": 0.05339181286549721,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.23176754385964907,
+        0.3248143274853802
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.2777777777777778,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.0009166666666664668,
+        0.09226315789473688
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.977,
+      "left_within_margin_support": 0.999,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 0.023,
+      "right_within_margin_support": 0.114,
+      "score_gap": 0.04552631578947375,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.013440789473684042,
+        0.07904312865497064
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.902,
+      "left_within_margin_support": 0.988,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 0.098,
+      "right_within_margin_support": 0.322,
+      "score_gap": 0.030994152046783685,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.06082236842105267,
+        0.009990497076023317
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.066,
+      "left_within_margin_support": 0.352,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 0.934,
+      "right_within_margin_support": 0.994,
+      "score_gap": -0.026023391812865504,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.02546783625730997,
+        0.1552397660818712
+      ],
+      "left": "claude-opus-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.996,
+      "left_within_margin_support": 1.0,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.004,
+      "right_within_margin_support": 0.016,
+      "score_gap": 0.09040935672514627,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.08172807017543861,
+        -0.00947149122807027
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.002,
+      "left_within_margin_support": 0.074,
+      "right": "glm-5-think_sierra_2026-03-02",
+      "right_support": 0.998,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.045964912280701764,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.18262353801169595,
+        0.27871783625730984
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-4-1-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.22956140350877197,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.16400877192982452,
+        0.26952119883040926
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-4-1_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.21634502923976606,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.02712792397660815,
+        0.09991666666666667
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-5-2-none_sierra_2026-02-26",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.01,
+      "score_gap": 0.06523391812865509,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.12483114035087726,
+        -0.04442397660818722
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.001,
+      "right": "gpt-5-2_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.08345029239766066,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.08228362573099425,
+        0.010760964912280681
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.08,
+      "left_within_margin_support": 0.263,
+      "right": "gpt-5_sierra_2025-08-09",
+      "right_support": 0.92,
+      "right_within_margin_support": 0.991,
+      "score_gap": -0.035584795321637275,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.14141228070175438,
+        0.2399744152046784
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.1888011695906433,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.09063669590643271,
+        0.0009941520467835502
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.033,
+      "left_within_margin_support": 0.172,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 0.967,
+      "right_within_margin_support": 0.993,
+      "score_gap": -0.04345029239766074,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.10309941520467829,
+        -0.011138888888888802
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.01,
+      "left_within_margin_support": 0.052,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 0.99,
+      "right_within_margin_support": 0.999,
+      "score_gap": -0.0579824561403508,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.16049853801169595,
+        -0.07423976608187144
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.11499999999999999,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.06573757309941516,
+        0.07053728070175436
+      ],
+      "left": "claude-sonnet-4-5_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.522,
+      "left_within_margin_support": 0.72,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.478,
+      "right_within_margin_support": 0.671,
+      "score_gap": 0.0014327485380117855,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.22641959064327483,
+        0.32893128654970755
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-4-1-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.27552631578947373,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.21495833333333336,
+        0.3133406432748538
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-4-1_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.2623099415204678,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.08008479532163747,
+        0.142232456140351
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "gpt-5-2-none_sierra_2026-02-26",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.11119883040935685,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.06885964912280707,
+        -0.005229532163742751
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 0.015,
+      "left_within_margin_support": 0.154,
+      "right": "gpt-5-2_sierra_2026-02-26",
+      "right_support": 0.984,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.0374853801169589,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.028584795321637366,
+        0.05219736842105251
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 0.706,
+      "left_within_margin_support": 0.938,
+      "right": "gpt-5_sierra_2025-08-09",
+      "right_support": 0.294,
+      "right_within_margin_support": 0.685,
+      "score_gap": 0.01038011695906449,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.18704459064327483,
+        0.28035672514619886
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.23476608187134507,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.04003143274853811,
+        0.04600584795321633
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 0.558,
+      "left_within_margin_support": 0.857,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 0.441,
+      "right_within_margin_support": 0.778,
+      "score_gap": 0.002514619883041025,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.05864839181286547,
+        0.03728362573099421
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 0.314,
+      "left_within_margin_support": 0.628,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 0.685,
+      "right_within_margin_support": 0.896,
+      "score_gap": -0.012017543859649038,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.10545321637426926,
+        -0.03052558479532158
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.009,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.06903508771929823,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.0222229532163743,
+        0.1160043859649124
+      ],
+      "left": "glm-5-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 0.923,
+      "left_within_margin_support": 0.972,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.077,
+      "right_within_margin_support": 0.202,
+      "score_gap": 0.04739766081871355,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.05772076023391816,
+        0.03096783625730988
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.282,
+      "left_within_margin_support": 0.605,
+      "right": "gpt-4-1_openai_2024-06-20",
+      "right_support": 0.718,
+      "right_within_margin_support": 0.92,
+      "score_gap": -0.013216374269005904,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.21784137426900582,
+        -0.11695175438596492
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5-2-none_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.16432748538011688,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.36437061403508764,
+        -0.26279020467836256
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5-2_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.31301169590643263,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.3229086257309941,
+        -0.20568932748538027
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5_sierra_2025-08-09",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.26514619883040924,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.09133187134502915,
+        0.007338450292397621
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.045,
+      "left_within_margin_support": 0.185,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.955,
+      "right_within_margin_support": 0.996,
+      "score_gap": -0.04076023391812866,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.3283048245614035,
+        -0.21975877192982446
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.2730116959064327,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.34304532163742685,
+        -0.2342097953216375
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.28754385964912277,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.39900730994152045,
+        -0.2886798245614035
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.34456140350877196,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.29816228070175427,
+        -0.15560964912280703
+      ],
+      "left": "gpt-4-1-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.22812865497076018,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.205092105263158,
+        -0.1039671052631579
+      ],
+      "left": "gpt-4-1_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5-2-none_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.15111111111111097,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.35794371345029247,
+        -0.24359064327485377
+      ],
+      "left": "gpt-4-1_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5-2_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.2997953216374267,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.30401242690058483,
+        -0.19962938596491217
+      ],
+      "left": "gpt-4-1_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5_sierra_2025-08-09",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.25192982456140334,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.07517690058479522,
+        0.01992324561403502
+      ],
+      "left": "gpt-4-1_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.127,
+      "left_within_margin_support": 0.375,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.873,
+      "right_within_margin_support": 0.975,
+      "score_gap": -0.02754385964912276,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.308315058479532,
+        -0.21033114035087716
+      ],
+      "left": "gpt-4-1_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.2597953216374268,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.32544590643274846,
+        -0.22203435672514626
+      ],
+      "left": "gpt-4-1_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.27432748538011686,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.39211988304093554,
+        -0.27378654970760224
+      ],
+      "left": "gpt-4-1_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.33134502923976605,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.2935752923976608,
+        -0.1343187134502924
+      ],
+      "left": "gpt-4-1_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.21491228070175428,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.18249269005847948,
+        -0.11549634502923972
+      ],
+      "left": "gpt-5-2-none_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5-2_sierra_2026-02-26",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.14868421052631575,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.1424276315789474,
+        -0.060334795321637366
+      ],
+      "left": "gpt-5-2-none_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "gpt-5_sierra_2025-08-09",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.10081871345029236,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.08069371345029243,
+        0.16904532163742686
+      ],
+      "left": "gpt-5-2-none_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.12356725146198821,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.15386403508771943,
+        -0.06120760233918123
+      ],
+      "left": "gpt-5-2-none_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.10868421052631583,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.1762054093567251,
+        -0.07021637426900587
+      ],
+      "left": "gpt-5-2-none_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.12321637426900589,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.21864692982456152,
+        -0.14054239766081872
+      ],
+      "left": "gpt-5-2-none_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.18023391812865508,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.13149926900584785,
+        0.0061403508771930015
+      ],
+      "left": "gpt-5-2-none_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.042,
+      "left_within_margin_support": 0.117,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.958,
+      "right_within_margin_support": 0.99,
+      "score_gap": -0.0638011695906433,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.007061403508771861,
+        0.09178801169590646
+      ],
+      "left": "gpt-5-2_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.988,
+      "left_within_margin_support": 0.999,
+      "right": "gpt-5_sierra_2025-08-09",
+      "right_support": 0.012,
+      "right_within_margin_support": 0.106,
+      "score_gap": 0.04786549707602339,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.22657821637426917,
+        0.31764985380116945
+      ],
+      "left": "gpt-5-2_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.27225146198830397,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.0070555555555555285,
+        0.0867872807017543
+      ],
+      "left": "gpt-5-2_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.949,
+      "left_within_margin_support": 0.995,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 0.051,
+      "right_within_margin_support": 0.188,
+      "score_gap": 0.039999999999999925,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.02386476608187124,
+        0.0764736842105262
+      ],
+      "left": "gpt-5-2_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.85,
+      "left_within_margin_support": 0.965,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 0.15,
+      "right_within_margin_support": 0.422,
+      "score_gap": 0.02546783625730986,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.06603508771929818,
+        0.001374999999999859
+      ],
+      "left": "gpt-5-2_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.035,
+      "left_within_margin_support": 0.252,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 0.965,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.03154970760233933,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.017250730994152027,
+        0.151360380116959
+      ],
+      "left": "gpt-5-2_sierra_2026-02-26",
+      "left_cheaper_support": null,
+      "left_support": 0.992,
+      "left_within_margin_support": 0.998,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.008,
+      "right_within_margin_support": 0.03,
+      "score_gap": 0.08488304093567245,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.18107967836257305,
+        0.2674978070175438
+      ],
+      "left": "gpt-5_sierra_2025-08-09",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "o4-mini_openai_2024-06-20",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.0,
+      "score_gap": 0.22438596491228058,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.04624122807017546,
+        0.029358187134502896
+      ],
+      "left": "gpt-5_sierra_2025-08-09",
+      "left_cheaper_support": null,
+      "left_support": 0.356,
+      "left_within_margin_support": 0.731,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 0.643,
+      "right_within_margin_support": 0.927,
+      "score_gap": -0.007865497076023464,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.05857748538011692,
+        0.012400584795321589
+      ],
+      "left": "gpt-5_sierra_2025-08-09",
+      "left_cheaper_support": null,
+      "left_support": 0.108,
+      "left_within_margin_support": 0.455,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 0.892,
+      "right_within_margin_support": 0.994,
+      "score_gap": -0.022397660818713527,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.12392251461988316,
+        -0.03969736842105271
+      ],
+      "left": "gpt-5_sierra_2025-08-09",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.002,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.07941520467836272,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.031850877192982394,
+        0.10607894736842095
+      ],
+      "left": "gpt-5_sierra_2025-08-09",
+      "left_cheaper_support": null,
+      "left_support": 0.852,
+      "left_within_margin_support": 0.954,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.148,
+      "right_within_margin_support": 0.31,
+      "score_gap": 0.03701754385964906,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.27953947368421067,
+        -0.18385818713450286
+      ],
+      "left": "o4-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2025-10-30",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.23225146198830404,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.29450438596491224,
+        -0.19943055555555556
+      ],
+      "left": "o4-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.2467836257309941,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.3565840643274854,
+        -0.25434868421052625
+      ],
+      "left": "o4-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.3038011695906433,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.2585679824561404,
+        -0.10851973684210522
+      ],
+      "left": "o4-mini_openai_2024-06-20",
+      "left_cheaper_support": null,
+      "left_support": 0.0,
+      "left_within_margin_support": 0.0,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 1.0,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.18736842105263152,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.051349415204678416,
+        0.021111842105263234
+      ],
+      "left": "qwen3-max_qwen_2025-10-30",
+      "left_cheaper_support": null,
+      "left_support": 0.213,
+      "left_within_margin_support": 0.609,
+      "right": "qwen3-max_qwen_2026-01-23",
+      "right_support": 0.787,
+      "right_within_margin_support": 0.973,
+      "score_gap": -0.014532163742690063,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.1205964912280701,
+        -0.029326754385965038
+      ],
+      "left": "qwen3-max_qwen_2025-10-30",
+      "left_cheaper_support": null,
+      "left_support": 0.002,
+      "left_within_margin_support": 0.008,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 0.998,
+      "right_within_margin_support": 1.0,
+      "score_gap": -0.07154970760233925,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.02478947368421049,
+        0.11662061403508761
+      ],
+      "left": "qwen3-max_qwen_2025-10-30",
+      "left_cheaper_support": null,
+      "left_support": 0.895,
+      "left_within_margin_support": 0.968,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.105,
+      "right_within_margin_support": 0.246,
+      "score_gap": 0.044883040935672525,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.10693055555555547,
+        -0.009109649122807144
+      ],
+      "left": "qwen3-max_qwen_2026-01-23",
+      "left_cheaper_support": null,
+      "left_support": 0.007,
+      "left_within_margin_support": 0.06,
+      "right": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "right_support": 0.993,
+      "right_within_margin_support": 0.999,
+      "score_gap": -0.05701754385964919,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        -0.010016812865497127,
+        0.131845760233918
+      ],
+      "left": "qwen3-max_qwen_2026-01-23",
+      "left_cheaper_support": null,
+      "left_support": 0.96,
+      "left_within_margin_support": 0.988,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.04,
+      "right_within_margin_support": 0.134,
+      "score_gap": 0.05941520467836259,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": null,
+      "gap_interval": [
+        0.05294225146198828,
+        0.18299707602339174
+      ],
+      "left": "qwen3.5-397b-a17b-think_sierra_2026-03-02",
+      "left_cheaper_support": null,
+      "left_support": 1.0,
+      "left_within_margin_support": 1.0,
+      "right": "toolorchestra_nvidia_2025-12-02",
+      "right_support": 0.0,
+      "right_within_margin_support": 0.002,
+      "score_gap": 0.11643274853801178,
+      "threshold": 0.9
+    }
+  ],
+  "comparisons_valid": true,
+  "configurations": {
+    "claude-3-7-sonnet_anthropic_2024-06-20": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.5935672514619883,
+      "score_interval": [
+        0.5430782163742689,
+        0.6459714912280701
+      ]
+    },
+    "claude-opus-4-5_sierra_2026-02-26": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.8530994152046784,
+      "score_interval": [
+        0.8199444444444445,
+        0.8864956140350877
+      ]
+    },
+    "claude-sonnet-4-5_sierra_2026-02-26": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.7641228070175439,
+      "score_interval": [
+        0.7233567251461989,
+        0.8068786549707602
+      ]
+    },
+    "glm-5-think_sierra_2026-03-02": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.8100877192982456,
+      "score_interval": [
+        0.7729502923976608,
+        0.8455029239766081
+      ]
+    },
+    "gpt-4-1-mini_openai_2024-06-20": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.5345614035087719,
+      "score_interval": [
+        0.48499342105263155,
+        0.5823230994152047
+      ]
+    },
+    "gpt-4-1_openai_2024-06-20": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.5477777777777778,
+      "score_interval": [
+        0.49581652046783625,
+        0.6006790935672515
+      ]
+    },
+    "gpt-5-2-none_sierra_2026-02-26": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.6988888888888888,
+      "score_interval": [
+        0.659063596491228,
+        0.7355043859649122
+      ]
+    },
+    "gpt-5-2_sierra_2026-02-26": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.8475730994152045,
+      "score_interval": [
+        0.8087397660818714,
+        0.8818508771929823
+      ]
+    },
+    "gpt-5_sierra_2025-08-09": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.7997076023391811,
+      "score_interval": [
+        0.7549429824561404,
+        0.8421549707602338
+      ]
+    },
+    "o4-mini_openai_2024-06-20": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.5753216374269006,
+      "score_interval": [
+        0.5260511695906432,
+        0.6225526315789474
+      ]
+    },
+    "qwen3-max_qwen_2025-10-30": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.8075730994152046,
+      "score_interval": [
+        0.764236111111111,
+        0.8490358187134502
+      ]
+    },
+    "qwen3-max_qwen_2026-01-23": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.8221052631578947,
+      "score_interval": [
+        0.7759926900584795,
+        0.8659758771929823
+      ]
+    },
+    "qwen3.5-397b-a17b-think_sierra_2026-03-02": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.8791228070175439,
+      "score_interval": [
+        0.8438837719298246,
+        0.9138377192982455
+      ]
+    },
+    "toolorchestra_nvidia_2025-12-02": {
+      "cost": null,
+      "cost_interval": null,
+      "cost_per_expected_success": null,
+      "cost_per_expected_success_interval": null,
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.7626900584795321,
+      "score_interval": [
+        0.7059561403508772,
+        0.8147397660818713
+      ]
+    }
+  },
+  "cost_comparable": false,
+  "cost_stat": "mean",
+  "kind": "workload_comparison",
+  "minimum_score": null,
+  "reason": null,
+  "recommendation_eligible": true,
+  "resampling": [
+    "task"
+  ],
+  "schema_version": 1,
+  "threshold": 0.9,
+  "unlabelled_tasks": [],
+  "unmatched_label_tasks": [],
+  "weights": {
+    "airline": 0.3333333333333333,
+    "retail": 0.3333333333333333,
+    "telecom": 0.3333333333333333
+  }
+}
