@@ -1,0 +1,14 @@
+{
+  "repo:astropy__astropy": 0.044,
+  "repo:django__django": 0.462,
+  "repo:matplotlib__matplotlib": 0.068,
+  "repo:mwaskom__seaborn": 0.004,
+  "repo:pallets__flask": 0.002,
+  "repo:psf__requests": 0.016,
+  "repo:pydata__xarray": 0.044,
+  "repo:pylint-dev__pylint": 0.02,
+  "repo:pytest-dev__pytest": 0.038,
+  "repo:scikit-learn__scikit-learn": 0.064,
+  "repo:sphinx-doc__sphinx": 0.088,
+  "repo:sympy__sympy": 0.15
+}

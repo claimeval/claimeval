@@ -565,6 +565,14 @@ def test_adapters_read_public_formats():
         ]}))
         rs, sk = adapters.tau2([f_zero])
         assert "m_zero" in sk and np.isnan(rs.cost).all()
+        f_infra = td / "m_infra.json"
+        f_infra.write_text(json.dumps({"simulations": [
+            {"task_id": "t1", "trial": "0", "reward_info": None,
+             "termination_reason": "infrastructure_error", "agent_cost": None},
+        ]}))
+        rs, sk = adapters.tau2([f_infra])
+        assert rs.point_estimates()[0][0] == 0.0
+        assert np.isnan(rs.cost).all() and "m_infra" in sk
         # Harbor (Terminal-Bench) layout: <sub>/<job>/<trial>/result.json
         for i, rew in enumerate((1.0, None)):
             p = td / "tb" / "agentX" / "job1" / f"t{i}"

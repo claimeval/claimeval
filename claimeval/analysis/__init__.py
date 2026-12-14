@@ -5,6 +5,25 @@ from .claims import Claim, evaluate_claims
 from .compare import Scenario, compare, format_rows
 from .baselines import METHODS, run_method
 from .report import analyze, format_report, headline
+from .workload import (
+    EVIDENCE_SCHEMA,
+    RoutePolicy,
+    check_evidence_freshness,
+    compare_categories,
+    compare_workload,
+    evaluate_accepted_outcomes,
+    evidence_document,
+    export_evidence,
+    join_task_labels,
+    markdown_receipt,
+    recommend_configuration,
+    predict_text_categories,
+    sensitivity_analysis,
+    suggest_followup_design,
+    validate_category_policy,
+    workload_tipping_points,
+    train_text_classifier,
+)
 
 __all__ = [
     "Claim",
@@ -23,4 +42,21 @@ __all__ = [
     "analyze",
     "format_report",
     "headline",
+    "EVIDENCE_SCHEMA",
+    "RoutePolicy",
+    "check_evidence_freshness",
+    "compare_categories",
+    "compare_workload",
+    "evaluate_accepted_outcomes",
+    "evidence_document",
+    "export_evidence",
+    "join_task_labels",
+    "markdown_receipt",
+    "recommend_configuration",
+    "predict_text_categories",
+    "sensitivity_analysis",
+    "suggest_followup_design",
+    "validate_category_policy",
+    "workload_tipping_points",
+    "train_text_classifier",
 ]
