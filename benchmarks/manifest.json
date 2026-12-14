@@ -1,0 +1,250 @@
+{
+  "analysis_scope": "Retrospective analysis of bundled public per-run datasets; no new benchmark runs or outcomes were generated.",
+  "bootstrap_replicates": {
+    "deepswe_v1_1": 10000,
+    "swe_bench_costed_acceptance": 1000,
+    "swe_bench_verified": 1000,
+    "tau2_bench": 1000,
+    "terminal_bench_2_0": 1000
+  },
+  "claimeval_version": "1.1.0",
+  "datasets": {
+    "deepswe_v1_1": {
+      "attempts_per_task_configuration": 4,
+      "repositories": 28,
+      "run_source": "https://github.com/agencyenterprise/coding-agent-cost-bench/tree/065578016d9d57f2ba006cac5056d9ebac69977a",
+      "run_source_commit": "065578016d9d57f2ba006cac5056d9ebac69977a",
+      "task_metadata_sha256": "bae967f6472943564c3fc5232fba3c8e0ac465c1be5ccf9dd4895d4ee9df6242",
+      "task_metadata_source": "https://deepswe.datacurve.ai/artifacts/v1.1/tasks.json",
+      "tasks": 33
+    },
+    "swe_bench_costed_subset": {
+      "note": "Per-task costs are available only for this subset; keep it separate from the 135-submission accuracy panel.",
+      "source": "https://github.com/SWE-bench/experiments/tree/40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+      "source_commit": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+      "submissions": 38,
+      "tasks": 500
+    },
+    "swe_bench_verified": {
+      "repositories": 12,
+      "source": "https://github.com/SWE-bench/experiments/tree/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified",
+      "source_commit": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+      "submissions": 135,
+      "tasks": 500
+    },
+    "tau2_bench": {
+      "complete_configuration_runs": "13 configurations have four attempts per task; one has one attempt per task",
+      "complete_configurations": 14,
+      "cost_note": "Agent costs are incomplete and not compared across the full configuration set.",
+      "domain_task_pairs": 278,
+      "domains": {
+        "airline": 50,
+        "retail": 114,
+        "telecom": 114
+      },
+      "infrastructure_errors_counted_as_failures": 107,
+      "scope_note": "Historical text leaderboard data; bootstrap inference is conditional on the three observed domains and is not directly comparable with \u03c4-bench 2.0.",
+      "snapshot_file": "tau2-bench/inputs/tau2-trials.json",
+      "source": "https://sierra-tau-bench-public.s3.amazonaws.com/",
+      "source_documentation": "https://github.com/sierra-research/tau2-bench/blob/main/docs/leaderboard-submission.md",
+      "source_files": 43,
+      "telecom_only_ablation_configurations": 1,
+      "trials": 15190
+    },
+    "terminal_bench_2_0": {
+      "leaderboard_source": "https://huggingface.co/datasets/harborframework/terminal-bench-2-leaderboard/tree/572b2614be2c0cb2527e14f5b1e4026f1072e6c1",
+      "submissions": 58,
+      "suite_commit": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "task_categories": 16,
+      "task_metadata_source": "https://huggingface.co/datasets/harborframework/terminal-bench-2.0",
+      "tasks": 89,
+      "trials": 26255
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 4690,
+      "sha256": "b150105dc36906944c66f97781d91fb4bcd1382a6ba28f4783db9932c1667065"
+    },
+    "deepswe-v1.1/inputs/field-map.json": {
+      "bytes": 149,
+      "sha256": "0d5823d3e3aa499295c9c884b251b5929e7be62e5e8c9de5142c6b788f78281e"
+    },
+    "deepswe-v1.1/inputs/glm-opus-per-run.csv": {
+      "bytes": 68868,
+      "sha256": "6c7b3ee487f2ecfdb77c33f11a5b8d3d414505d544cfbeeeff7cfa03a31831f8"
+    },
+    "deepswe-v1.1/inputs/kimi-per-run.csv": {
+      "bytes": 49794,
+      "sha256": "4bd281031ac26c4bd51007e78a3d18ed7c181d247224af37480bc995769afe8a"
+    },
+    "deepswe-v1.1/inputs/task-labels.json": {
+      "bytes": 1666,
+      "sha256": "bf464c35d8a4a41630c66cac40541255ddc9a515e277404e27caf19b2dd4666d"
+    },
+    "deepswe-v1.1/inputs/task-weights.json": {
+      "bytes": 23,
+      "sha256": "0b79d99eefc4b29ed77a2acf2b515ea254a3faa00782bf44616fc92c56e311ff"
+    },
+    "deepswe-v1.1/inputs/tasks-v1.1.json": {
+      "bytes": 57634,
+      "sha256": "bae967f6472943564c3fc5232fba3c8e0ac465c1be5ccf9dd4895d4ee9df6242"
+    },
+    "deepswe-v1.1/prepare.py": {
+      "bytes": 3030,
+      "sha256": "e35a6dbabf8ee0004c2910f23dca3aa8c41048312e170bd9f7f7f17e3fe41c61"
+    },
+    "deepswe-v1.1/results/glm-opus-billed.json": {
+      "bytes": 6054,
+      "sha256": "875fbff35343607698e5d41d24ceb9f66e325c66efb28e80331b4093a2332c9a"
+    },
+    "deepswe-v1.1/results/glm-opus-solo.json": {
+      "bytes": 6064,
+      "sha256": "4124499d2c10f6bb637a58e3854b7ba2ea94d18868ab0eeb2a6affc7dc856ea9"
+    },
+    "deepswe-v1.1/results/kimi-billed.json": {
+      "bytes": 3957,
+      "sha256": "eff86b3a9a84c5909ded049d207a8aa81bfd4591e19de0bb5124c5a3a5599a2b"
+    },
+    "deepswe-v1.1/results/kimi-solo.json": {
+      "bytes": 3961,
+      "sha256": "e45994ec5bcbc49e1041b613a9759d70ec419c089eecf28959e1d309ad656a07"
+    },
+    "reproduce.py": {
+      "bytes": 9867,
+      "sha256": "e4fd7361cf034c7c9eac688c90c99fab4d4f0c8385db98c2d4dd6bc6e96c7c26"
+    },
+    "swe-bench-verified/inputs/costed-runs.jsonl": {
+      "bytes": 3568389,
+      "sha256": "dcd9ca0d5e1dc934ddd3fbb7917495380471cd1b7a697396a1a537f6f15b0574"
+    },
+    "swe-bench-verified/inputs/equal-repository-weights.json": {
+      "bytes": 588,
+      "sha256": "456df479c04fa42cab2adb9b3a1f5cf8a59103d24a4ebead3ea2506091ca1f78"
+    },
+    "swe-bench-verified/inputs/field-map.json": {
+      "bytes": 149,
+      "sha256": "0d5823d3e3aa499295c9c884b251b5929e7be62e5e8c9de5142c6b788f78281e"
+    },
+    "swe-bench-verified/inputs/repository-labels.json": {
+      "bytes": 26075,
+      "sha256": "f14ca4f881af0ef9356ae2418ff0ec618ebaae6e393e2110a1cc2bed832868b6"
+    },
+    "swe-bench-verified/inputs/task-prevalence-weights.json": {
+      "bytes": 418,
+      "sha256": "6338aaf2dcd386b57ab0b7577d3f2566bd259d20690f9fecce596f2f341616cc"
+    },
+    "swe-bench-verified/inputs/verified-runs.jsonl": {
+      "bytes": 11426876,
+      "sha256": "9fdbd5a79918c6d115e141805171bb8cc3cb0ec89ef5aa88c4a906ddb0df6232"
+    },
+    "swe-bench-verified/results/cost-per-accepted.json": {
+      "bytes": 23433,
+      "sha256": "ac4ead73cd33a2ac0b3e6a5dc050ffe089200644137dd49ee531b20bb78d6d7f"
+    },
+    "swe-bench-verified/results/equal-repository.json": {
+      "bytes": 4612132,
+      "sha256": "493ae4c50442522378e8931ce2ad19064fef5a49dcc952a9faf23e45926f3752"
+    },
+    "swe-bench-verified/results/task-prevalence.json": {
+      "bytes": 4536281,
+      "sha256": "78094cfd8db4cffac5f6866e3cc4fc1add26d424884717facb033e7c61dc481f"
+    },
+    "tau2-bench/inputs/field-map.json": {
+      "bytes": 123,
+      "sha256": "e1b3963f0933ac8f4eb1d0afb60bee0529c6bcd097b5a2902f39156b22fe2a6a"
+    },
+    "tau2-bench/inputs/tau2-trials.json": {
+      "bytes": 5820866,
+      "sha256": "eed53051581ab1dfaedea46adb791d7deddb09803ddd5bf3be66d290ba8472d6"
+    },
+    "tau2-bench/prepare.py": {
+      "bytes": 4069,
+      "sha256": "321d2924399cfe893a9c0faa2724685f30db5cb91c412717d3257d7bd2cc5ca3"
+    },
+    "tau2-bench/results/equal-domain.json": {
+      "bytes": 53885,
+      "sha256": "e04dc211a6aa651f3cae49c53f68e00a3bf83b689bf86cd2cf03525fa3f8a81a"
+    },
+    "tau2-bench/results/task-prevalence.json": {
+      "bytes": 53845,
+      "sha256": "72ee3efa3d4c4e80217830a9df0c458f9a4440375d9499259b1fd6f4651e0c89"
+    },
+    "tau2-bench/results/telecom-ablation.json": {
+      "bytes": 2422,
+      "sha256": "8aed2cc44a1bd1b8d99a215c5a98b617f3cbebd3a85a207ac83cdb58351975ba"
+    },
+    "terminal-bench-2.0/inputs/equal-category-weights.json": {
+      "bytes": 452,
+      "sha256": "c93eb35be7461d8cb68afb6951b586fd3f1ae62ad98272dbafe8f777937385f0"
+    },
+    "terminal-bench-2.0/inputs/field-map.json": {
+      "bytes": 149,
+      "sha256": "0d5823d3e3aa499295c9c884b251b5929e7be62e5e8c9de5142c6b788f78281e"
+    },
+    "terminal-bench-2.0/inputs/runs.jsonl": {
+      "bytes": 4360904,
+      "sha256": "4a6d5fcff15da24116f7dfc10b1465276b19f382a17e15b894d5c2245a6a182c"
+    },
+    "terminal-bench-2.0/inputs/task-labels.json": {
+      "bytes": 3873,
+      "sha256": "7b83f6bd9859194ed770c915ca4187d5e719553f06bb84cb9e9434e110edbd0b"
+    },
+    "terminal-bench-2.0/inputs/task-prevalence-weights.json": {
+      "bytes": 662,
+      "sha256": "d78b58a4dcaa59fd1846cae4c867b15b19cddce9880504536c088090c0d9fa18"
+    },
+    "terminal-bench-2.0/results/equal-category.json": {
+      "bytes": 877319,
+      "sha256": "f4ea4c7b644aca67c0d25527a8a0aaba6926c59b57175ca4fef2a44bda8211d3"
+    },
+    "terminal-bench-2.0/results/task-prevalence.json": {
+      "bytes": 878565,
+      "sha256": "6126695729fad38b53081b93999e60611a5b86d28b5a64590083655a60730512"
+    }
+  },
+  "random_seeds": {
+    "deepswe_v1_1": 0,
+    "swe_bench_costed_acceptance": 4305,
+    "swe_bench_equal_repository": 3303,
+    "swe_bench_task_prevalence": 3302,
+    "tau2_equal_domain": 5402,
+    "tau2_task_prevalence": 5401,
+    "tau2_telecom_ablation": 5403,
+    "terminal_bench_equal_category": 1104,
+    "terminal_bench_task_prevalence": 1103
+  },
+  "reproduction_inputs": [
+    "reproduce.py",
+    "deepswe-v1.1/prepare.py",
+    "tau2-bench/prepare.py",
+    "deepswe-v1.1/inputs/field-map.json",
+    "deepswe-v1.1/inputs/glm-opus-per-run.csv",
+    "deepswe-v1.1/inputs/kimi-per-run.csv",
+    "deepswe-v1.1/inputs/task-labels.json",
+    "deepswe-v1.1/inputs/task-weights.json",
+    "deepswe-v1.1/inputs/tasks-v1.1.json",
+    "swe-bench-verified/inputs/costed-runs.jsonl",
+    "swe-bench-verified/inputs/equal-repository-weights.json",
+    "swe-bench-verified/inputs/field-map.json",
+    "swe-bench-verified/inputs/repository-labels.json",
+    "swe-bench-verified/inputs/task-prevalence-weights.json",
+    "swe-bench-verified/inputs/verified-runs.jsonl",
+    "tau2-bench/inputs/field-map.json",
+    "tau2-bench/inputs/tau2-trials.json",
+    "terminal-bench-2.0/inputs/equal-category-weights.json",
+    "terminal-bench-2.0/inputs/field-map.json",
+    "terminal-bench-2.0/inputs/runs.jsonl",
+    "terminal-bench-2.0/inputs/task-labels.json",
+    "terminal-bench-2.0/inputs/task-prevalence-weights.json"
+  ],
+  "resampling_modes": {
+    "deepswe_v1_1_workload": "cluster_t (repository clusters; four attempts per task/configuration)",
+    "swe_bench_costed_acceptance": "task",
+    "swe_bench_verified_workload": "task (conditional on the fixed set of 12 repositories)",
+    "tau2_bench_workload": "task (conditional on three observed domains)",
+    "terminal_bench_2_0_workload": "task"
+  },
+  "schema_version": 1,
+  "snapshot_date": "2026-12-14"
+}

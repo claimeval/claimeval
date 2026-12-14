@@ -1,0 +1,14 @@
+{
+  "repo:astropy__astropy": 0.08333333333333333,
+  "repo:django__django": 0.08333333333333333,
+  "repo:matplotlib__matplotlib": 0.08333333333333333,
+  "repo:mwaskom__seaborn": 0.08333333333333333,
+  "repo:pallets__flask": 0.08333333333333333,
+  "repo:psf__requests": 0.08333333333333333,
+  "repo:pydata__xarray": 0.08333333333333333,
+  "repo:pylint-dev__pylint": 0.08333333333333333,
+  "repo:pytest-dev__pytest": 0.08333333333333333,
+  "repo:scikit-learn__scikit-learn": 0.08333333333333333,
+  "repo:sphinx-doc__sphinx": 0.08333333333333333,
+  "repo:sympy__sympy": 0.08333333333333333
+}

@@ -1,0 +1,8 @@
+{
+  "config": "config",
+  "task": "task",
+  "success": "success",
+  "cost": "cost",
+  "seed": "seed",
+  "group": "group"
+}
