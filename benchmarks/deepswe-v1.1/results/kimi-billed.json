@@ -1,0 +1,152 @@
+{
+  "accuracy_margin": 0.02,
+  "categories": [
+    {
+      "category": "all tasks",
+      "clustered": true,
+      "clusters": 28,
+      "cost_comparable": true,
+      "coverage": {
+        "Kimi K3 default / opencode": 1.0,
+        "Kimi K3 high / opencode": 1.0,
+        "Kimi K3 low / opencode": 1.0
+      },
+      "resampling": "cluster_t",
+      "tasks": 33,
+      "weight": 1.0
+    }
+  ],
+  "cluster_draw_strategy": "shared",
+  "comparisons": [
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": 2.16877196969697,
+      "gap_interval": [
+        -0.13125774593708195,
+        0.0686325910183404
+      ],
+      "left": "Kimi K3 default / opencode",
+      "left_cheaper_support": 0.0,
+      "left_support": 0.2843,
+      "left_within_margin_support": 0.406,
+      "right": "Kimi K3 high / opencode",
+      "right_support": 0.7157,
+      "right_within_margin_support": 0.8524,
+      "score_gap": -0.030303030303030387,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": 3.1550545454545462,
+      "gap_interval": [
+        -0.09464355936508595,
+        0.12393022124720587
+      ],
+      "left": "Kimi K3 default / opencode",
+      "left_cheaper_support": 0.0,
+      "left_support": 0.5726,
+      "left_within_margin_support": 0.7363,
+      "right": "Kimi K3 low / opencode",
+      "right_support": 0.4274,
+      "right_within_margin_support": 0.5411,
+      "score_gap": 0.015151515151515138,
+      "threshold": 0.9
+    },
+    {
+      "accuracy_margin": 0.02,
+      "cost_gap": 0.9862825757575762,
+      "gap_interval": [
+        -0.0622489929196426,
+        0.158557478536561
+      ],
+      "left": "Kimi K3 high / opencode",
+      "left_cheaper_support": 0.0,
+      "left_support": 0.7679,
+      "left_within_margin_support": 0.8764,
+      "right": "Kimi K3 low / opencode",
+      "right_support": 0.2321,
+      "right_within_margin_support": 0.3365,
+      "score_gap": 0.045454545454545525,
+      "threshold": 0.9
+    }
+  ],
+  "comparisons_valid": true,
+  "configurations": {
+    "Kimi K3 default / opencode": {
+      "cost": 4.472636363636364,
+      "cost_interval": [
+        3.6940021546086657,
+        5.429609783183037
+      ],
+      "cost_per_expected_success": 8.199833333333334,
+      "cost_per_expected_success_interval": [
+        6.1068985081117635,
+        11.568469491726075
+      ],
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.5454545454545454,
+      "score_interval": [
+        0.413708641552108,
+        0.679753161452301
+      ]
+    },
+    "Kimi K3 high / opencode": {
+      "cost": 2.3038643939393944,
+      "cost_interval": [
+        1.815452819958037,
+        2.89964354124778
+      ],
+      "cost_per_expected_success": 4.001448684210526,
+      "cost_per_expected_success_interval": [
+        2.9263949857723635,
+        5.679399006180039
+      ],
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.5757575757575758,
+      "score_interval": [
+        0.45579961953358494,
+        0.699326147693655
+      ]
+    },
+    "Kimi K3 low / opencode": {
+      "cost": 1.3175818181818182,
+      "cost_interval": [
+        1.0023874090194578,
+        1.7199786355856084
+      ],
+      "cost_per_expected_success": 2.484582857142857,
+      "cost_per_expected_success_interval": [
+        1.737342201827439,
+        3.720007912964425
+      ],
+      "coverage": 1.0,
+      "metadata": {},
+      "minimum_score_support": null,
+      "score": 0.5303030303030303,
+      "score_interval": [
+        0.40108099429144417,
+        0.6579097908644717
+      ]
+    }
+  },
+  "cost_comparable": true,
+  "cost_stat": "mean",
+  "kind": "workload_comparison",
+  "minimum_score": null,
+  "reason": null,
+  "recommendation_eligible": true,
+  "resampling": [
+    "cluster_t"
+  ],
+  "schema_version": 1,
+  "threshold": 0.9,
+  "unlabelled_tasks": [],
+  "unmatched_label_tasks": [],
+  "weights": {
+    "all tasks": 1.0
+  }
+}
