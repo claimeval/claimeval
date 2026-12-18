@@ -173,6 +173,8 @@ See [public benchmark results and reproduction instructions](BENCHMARK_RESULTS.m
 | `claimeval coverage` | Validate estimator calibration against known ground truth |
 | `claimeval demo` | Run an end-to-end demonstration on synthetic benchmark data |
 
+Version 1.2.0 adds cost-free task-score summaries and a reproducible OSWorld v2.1 ranking-claim audit. Use `claimeval.analysis.summarize_scores` with a complete `RolloutSet` to report task-weighted scores and task-bootstrap intervals when costs are unavailable.
+
 Version 1.1.0 adds offline category and workload comparisons, supported
 configuration recommendations, sensitivity and follow-up design analyses,
 held-out router validation, accepted-outcome cost analysis, and portable

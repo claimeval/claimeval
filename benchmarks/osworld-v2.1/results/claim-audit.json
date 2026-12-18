@@ -1,0 +1,637 @@
+{
+  "benchmark": "OSWorld v2.1 / OpenGCUA",
+  "bootstrap_replicates": 10000,
+  "claims": [
+    {
+      "bootstrap_support": 0.9321,
+      "comparators": [
+        "Claude Opus 5",
+        "Gemini 3.8 Flash",
+        "GLM-5.3-Flash",
+        "Qwen3.8-Max",
+        "Qwen3.8-Flash",
+        "Kimi K3",
+        "DeepSeek-V4.1-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-leader",
+      "kind": "top1",
+      "mode": "task",
+      "probability": 0.9321,
+      "subject": "GPT-6 Astra",
+      "subject_acc": 0.7573893624012337,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9499,
+      "comparators": [
+        "Claude Opus 5"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-1-2",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9499,
+      "subject": "GPT-6 Astra",
+      "subject_acc": 0.7573893624012337,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9839,
+      "comparators": [
+        "Gemini 3.8 Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-1-3",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9839,
+      "subject": "GPT-6 Astra",
+      "subject_acc": 0.7573893624012337,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9945,
+      "comparators": [
+        "GLM-5.3-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-1-4",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9945,
+      "subject": "GPT-6 Astra",
+      "subject_acc": 0.7573893624012337,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9897,
+      "comparators": [
+        "Qwen3.8-Max"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-1-5",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9897,
+      "subject": "GPT-6 Astra",
+      "subject_acc": 0.7573893624012337,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9985,
+      "comparators": [
+        "Qwen3.8-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-1-6",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9985,
+      "subject": "GPT-6 Astra",
+      "subject_acc": 0.7573893624012337,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 1.0,
+      "comparators": [
+        "Kimi K3"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-1-7",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 1.0,
+      "subject": "GPT-6 Astra",
+      "subject_acc": 0.7573893624012337,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9999,
+      "comparators": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-1-8",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9999,
+      "subject": "GPT-6 Astra",
+      "subject_acc": 0.7573893624012337,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.7817,
+      "comparators": [
+        "Gemini 3.8 Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-2-3",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.7817,
+      "subject": "Claude Opus 5",
+      "subject_acc": 0.7016579308291268,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.9279,
+      "comparators": [
+        "GLM-5.3-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-2-4",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9279,
+      "subject": "Claude Opus 5",
+      "subject_acc": 0.7016579308291268,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.8028,
+      "comparators": [
+        "Qwen3.8-Max"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-2-5",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.8028,
+      "subject": "Claude Opus 5",
+      "subject_acc": 0.7016579308291268,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.9717,
+      "comparators": [
+        "Qwen3.8-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-2-6",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9717,
+      "subject": "Claude Opus 5",
+      "subject_acc": 0.7016579308291268,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9982,
+      "comparators": [
+        "Kimi K3"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-2-7",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9982,
+      "subject": "Claude Opus 5",
+      "subject_acc": 0.7016579308291268,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9921,
+      "comparators": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-2-8",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9921,
+      "subject": "Claude Opus 5",
+      "subject_acc": 0.7016579308291268,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.7072,
+      "comparators": [
+        "GLM-5.3-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-3-4",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.7072,
+      "subject": "Gemini 3.8 Flash",
+      "subject_acc": 0.6700487154602083,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.4661,
+      "comparators": [
+        "Qwen3.8-Max"
+      ],
+      "holds_at_point_estimate": false,
+      "id": "published-order-3-5",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.4661,
+      "subject": "Gemini 3.8 Flash",
+      "subject_acc": 0.6700487154602083,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.8584,
+      "comparators": [
+        "Qwen3.8-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-3-6",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.8584,
+      "subject": "Gemini 3.8 Flash",
+      "subject_acc": 0.6700487154602083,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.9852,
+      "comparators": [
+        "Kimi K3"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-3-7",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9852,
+      "subject": "Gemini 3.8 Flash",
+      "subject_acc": 0.6700487154602083,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.96,
+      "comparators": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-3-8",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.96,
+      "subject": "Gemini 3.8 Flash",
+      "subject_acc": 0.6700487154602083,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.2449,
+      "comparators": [
+        "Qwen3.8-Max"
+      ],
+      "holds_at_point_estimate": false,
+      "id": "published-order-4-5",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.2449,
+      "subject": "GLM-5.3-Flash",
+      "subject_acc": 0.6485135133580844,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.6815,
+      "comparators": [
+        "Qwen3.8-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-4-6",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.6815,
+      "subject": "GLM-5.3-Flash",
+      "subject_acc": 0.6485135133580844,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.9409,
+      "comparators": [
+        "Kimi K3"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-4-7",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9409,
+      "subject": "GLM-5.3-Flash",
+      "subject_acc": 0.6485135133580844,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9092,
+      "comparators": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-4-8",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9092,
+      "subject": "GLM-5.3-Flash",
+      "subject_acc": 0.6485135133580844,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9019,
+      "comparators": [
+        "Qwen3.8-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-5-6",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9019,
+      "subject": "Qwen3.8-Max",
+      "subject_acc": 0.6730480132792022,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9907,
+      "comparators": [
+        "Kimi K3"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-5-7",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9907,
+      "subject": "Qwen3.8-Max",
+      "subject_acc": 0.6730480132792022,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.9938,
+      "comparators": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-5-8",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9938,
+      "subject": "Qwen3.8-Max",
+      "subject_acc": 0.6730480132792022,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.8183,
+      "comparators": [
+        "Kimi K3"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-6-7",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.8183,
+      "subject": "Qwen3.8-Flash",
+      "subject_acc": 0.6281492633225395,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.7748,
+      "comparators": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "published-order-6-8",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.7748,
+      "subject": "Qwen3.8-Flash",
+      "subject_acc": 0.6281492633225395,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.4522,
+      "comparators": [
+        "DeepSeek-V4.1-Flash"
+      ],
+      "holds_at_point_estimate": false,
+      "id": "published-order-7-8",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.4522,
+      "subject": "Kimi K3",
+      "subject_acc": 0.5919258842487864,
+      "supported": false
+    }
+  ],
+  "limitations": [
+    "Claims audit the ordering implied by the paper's OpenGCUA score table.",
+    "Some reconstructed scores differ from the published table; see differences.",
+    "All source attempts, including unscored attempts, remain in the input indexes.",
+    "Task bootstrap is conditional on selected attempts and the offline subset.",
+    "No dollar costs or paired baseline trajectories are available in these indexes."
+  ],
+  "paper": "https://arxiv.org/abs/2610.22200",
+  "published_vs_reconstructed": {
+    "Claude Opus 5": {
+      "difference": 0.000657930829126796,
+      "published_score": 0.701,
+      "reconstructed_score": 0.7016579308291268
+    },
+    "DeepSeek-V4.1-Flash": {
+      "difference": 0.020482234094345908,
+      "published_score": 0.5770000000000001,
+      "reconstructed_score": 0.597482234094346
+    },
+    "GLM-5.3-Flash": {
+      "difference": -0.00048648664191563995,
+      "published_score": 0.649,
+      "reconstructed_score": 0.6485135133580844
+    },
+    "GPT-6 Astra": {
+      "difference": 0.0003893624012336616,
+      "published_score": 0.757,
+      "reconstructed_score": 0.7573893624012337
+    },
+    "Gemini 3.8 Flash": {
+      "difference": 4.871546020823736e-05,
+      "published_score": 0.67,
+      "reconstructed_score": 0.6700487154602083
+    },
+    "Kimi K3": {
+      "difference": -7.411575121363256e-05,
+      "published_score": 0.5920000000000001,
+      "reconstructed_score": 0.5919258842487864
+    },
+    "Qwen3.8-Flash": {
+      "difference": 0.023149263322539526,
+      "published_score": 0.605,
+      "reconstructed_score": 0.6281492633225395
+    },
+    "Qwen3.8-Max": {
+      "difference": 0.03304801327920215,
+      "published_score": 0.64,
+      "reconstructed_score": 0.6730480132792022
+    }
+  },
+  "record_counts_full_108": {
+    "Claude Opus 5": {
+      "all_runs": 228,
+      "all_tasks": 108,
+      "unscored_runs": 118
+    },
+    "DeepSeek-V4.1-Flash": {
+      "all_runs": 238,
+      "all_tasks": 108,
+      "unscored_runs": 130
+    },
+    "GLM-5.3-Flash": {
+      "all_runs": 137,
+      "all_tasks": 108,
+      "unscored_runs": 29
+    },
+    "GPT-6 Astra": {
+      "all_runs": 179,
+      "all_tasks": 108,
+      "unscored_runs": 71
+    },
+    "Gemini 3.8 Flash": {
+      "all_runs": 1984,
+      "all_tasks": 108,
+      "unscored_runs": 1876
+    },
+    "Kimi K3": {
+      "all_runs": 436,
+      "all_tasks": 108,
+      "unscored_runs": 327
+    },
+    "Qwen3.8-Flash": {
+      "all_runs": 155,
+      "all_tasks": 108,
+      "unscored_runs": 47
+    },
+    "Qwen3.8-Max": {
+      "all_runs": 123,
+      "all_tasks": 108,
+      "unscored_runs": 13
+    }
+  },
+  "score_summary": {
+    "bootstrap_replicates": 10000,
+    "configurations": {
+      "Claude Opus 5": {
+        "best_run_per_task_mean": 0.7016579308291268,
+        "full_score_rate_task_weighted": 0.36585365853658536,
+        "mean_task_score": 0.7016579308291268,
+        "runs": 82,
+        "runs_per_task": {
+          "1": 82
+        },
+        "score_interval_95": [
+          0.6214140888108654,
+          0.7777887988637464
+        ],
+        "tasks": 82
+      },
+      "DeepSeek-V4.1-Flash": {
+        "best_run_per_task_mean": 0.597482234094346,
+        "full_score_rate_task_weighted": 0.2682926829268293,
+        "mean_task_score": 0.597482234094346,
+        "runs": 82,
+        "runs_per_task": {
+          "1": 82
+        },
+        "score_interval_95": [
+          0.5141770518675912,
+          0.6766011655544987
+        ],
+        "tasks": 82
+      },
+      "GLM-5.3-Flash": {
+        "best_run_per_task_mean": 0.6485135133580844,
+        "full_score_rate_task_weighted": 0.2926829268292683,
+        "mean_task_score": 0.6485135133580844,
+        "runs": 82,
+        "runs_per_task": {
+          "1": 82
+        },
+        "score_interval_95": [
+          0.5695580989268993,
+          0.7245869861342257
+        ],
+        "tasks": 82
+      },
+      "GPT-6 Astra": {
+        "best_run_per_task_mean": 0.7573893624012337,
+        "full_score_rate_task_weighted": 0.4634146341463415,
+        "mean_task_score": 0.7573893624012337,
+        "runs": 82,
+        "runs_per_task": {
+          "1": 82
+        },
+        "score_interval_95": [
+          0.6761498300458748,
+          0.8324584171656708
+        ],
+        "tasks": 82
+      },
+      "Gemini 3.8 Flash": {
+        "best_run_per_task_mean": 0.6700487154602083,
+        "full_score_rate_task_weighted": 0.3170731707317073,
+        "mean_task_score": 0.6700487154602083,
+        "runs": 82,
+        "runs_per_task": {
+          "1": 82
+        },
+        "score_interval_95": [
+          0.5961634989688085,
+          0.7399258065219547
+        ],
+        "tasks": 82
+      },
+      "Kimi K3": {
+        "best_run_per_task_mean": 0.5919258842487864,
+        "full_score_rate_task_weighted": 0.21951219512195122,
+        "mean_task_score": 0.5919258842487864,
+        "runs": 82,
+        "runs_per_task": {
+          "1": 82
+        },
+        "score_interval_95": [
+          0.5130312972822538,
+          0.6664183597387693
+        ],
+        "tasks": 82
+      },
+      "Qwen3.8-Flash": {
+        "best_run_per_task_mean": 0.6281492633225395,
+        "full_score_rate_task_weighted": 0.3048780487804878,
+        "mean_task_score": 0.6281492633225395,
+        "runs": 82,
+        "runs_per_task": {
+          "1": 82
+        },
+        "score_interval_95": [
+          0.5480828174679806,
+          0.7064733562859067
+        ],
+        "tasks": 82
+      },
+      "Qwen3.8-Max": {
+        "best_run_per_task_mean": 0.6730480132792022,
+        "full_score_rate_task_weighted": 0.3170731707317073,
+        "mean_task_score": 0.6730480132792022,
+        "runs": 82,
+        "runs_per_task": {
+          "1": 82
+        },
+        "score_interval_95": [
+          0.597339667581031,
+          0.7460274112208678
+        ],
+        "tasks": 82
+      }
+    },
+    "kind": "task_score_summary",
+    "resampling": "paired task bootstrap of observed task means",
+    "schema_version": 1
+  },
+  "seed": 6201,
+  "selection": "latest evaluated attempt per task, as selected by source index",
+  "source": "https://github.com/Tongyi-MAI/OpenGCUA",
+  "source_revision": "55c33aea792b48b9c1330a514bfcc8f6d3ecc704",
+  "support_threshold": 0.9,
+  "task_source_revision": "325ab352e2ff7410854bf8e3324c391bc60e7526",
+  "task_subset": "offline 82"
+}

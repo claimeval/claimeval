@@ -36,9 +36,12 @@ are listed with byte counts and SHA-256 digests in [`manifest.json`](manifest.js
 | [Terminal-Bench 2.0](terminal-bench-2.0/) | 26,255 public leaderboard trials, 58 submissions, 89 tasks, and 16 task categories | Task-prevalence and equal-category workload results |
 | [SWE-bench Verified](swe-bench-verified/) | 135 submissions over 500 tasks for accuracy; separate 38-submission costed subset | Task-prevalence, equal-repository, and cost-per-accepted-outcome results |
 | [τ²-Bench](tau2-bench/) | 15,190 public S3 trial records from 43 source files; 14 configurations cover all 278 domain/task pairs, plus a telecom-only ablation | Task-prevalence, equal-domain, and telecom-ablation results |
+| [OSWorld v2.1](osworld-v2.1/) | 8 OpenGCUA configurations, 82 shared offline tasks; all 108-task run indexes retained | Published ranking and pairwise claim audits |
 | [DeepSWE v1.1](deepswe-v1.1/) | Public per-run CSVs and official task/repository metadata; two studies with four attempts per task/configuration | Four reports separating the two studies and two cost attributions |
 
 ## Provenance and interpretation
+
+- **OSWorld:** [OpenGCUA task indexes](https://github.com/Tongyi-MAI/OpenGCUA/tree/55c33aea792b48b9c1330a514bfcc8f6d3ecc704/site/src/trajectory-data) and the [official offline task list](https://github.com/xlang-ai/OSWorld-V2/blob/325ab352e2ff7410854bf8e3324c391bc60e7526/evaluation_examples/test_v2_offline_no_internet.json) are pinned. The audit uses the latest evaluated attempt for each of 82 offline tasks across eight configurations. All indexed attempts remain in the snapshots. Some reconstructed scores differ from the paper's table. Costs and paired baseline runs are unavailable. See the [dataset guide](osworld-v2.1/README.md).
 
 - **Terminal-Bench:** the run snapshot comes from the public
   [Harbor leaderboard dataset](https://huggingface.co/datasets/harborframework/terminal-bench-2-leaderboard/tree/572b2614be2c0cb2527e14f5b1e4026f1072e6c1).
