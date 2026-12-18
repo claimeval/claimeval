@@ -158,6 +158,10 @@ def main() -> int:
             ]),
         ])
 
+        osworld_output = result_path("osworld-v2.1", "claim-audit.json")
+        run([sys.executable, "benchmarks/osworld-v2.1/prepare.py", "--output", str(osworld_output)])
+        print("generated osworld-v2.1/results/claim-audit.json")
+
         for dataset, filename, arguments in jobs:
             output = result_path(dataset, filename)
             run([sys.executable, "-m", "claimeval", *arguments], output)

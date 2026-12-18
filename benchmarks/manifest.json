@@ -2,12 +2,13 @@
   "analysis_scope": "Retrospective analysis of bundled public per-run datasets; no new benchmark runs or outcomes were generated.",
   "bootstrap_replicates": {
     "deepswe_v1_1": 10000,
+    "osworld_v2_1": 10000,
     "swe_bench_costed_acceptance": 1000,
     "swe_bench_verified": 1000,
     "tau2_bench": 1000,
     "terminal_bench_2_0": 1000
   },
-  "claimeval_version": "1.1.0",
+  "claimeval_version": "1.2.0",
   "datasets": {
     "deepswe_v1_1": {
       "attempts_per_task_configuration": 4,
@@ -17,6 +18,15 @@
       "task_metadata_sha256": "bae967f6472943564c3fc5232fba3c8e0ac465c1be5ccf9dd4895d4ee9df6242",
       "task_metadata_source": "https://deepswe.datacurve.ai/artifacts/v1.1/tasks.json",
       "tasks": 33
+    },
+    "osworld_v2_1": {
+      "configurations": 8,
+      "cost_note": "No per-task dollar costs or paired baseline trajectories.",
+      "full_tasks": 108,
+      "offline_tasks": 82,
+      "source": "https://github.com/Tongyi-MAI/OpenGCUA",
+      "source_revision": "55c33aea792b48b9c1330a514bfcc8f6d3ecc704",
+      "task_source_revision": "325ab352e2ff7410854bf8e3324c391bc60e7526"
     },
     "swe_bench_costed_subset": {
       "note": "Per-task costs are available only for this subset; keep it separate from the 135-submission accuracy panel.",
@@ -63,8 +73,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 4690,
-      "sha256": "b150105dc36906944c66f97781d91fb4bcd1382a6ba28f4783db9932c1667065"
+      "bytes": 5499,
+      "sha256": "366fda64c0f92b39285e5a0ba0475f6d88c72b5975744b9f1c3fea7753a6062e"
     },
     "deepswe-v1.1/inputs/field-map.json": {
       "bytes": 149,
@@ -110,9 +120,61 @@
       "bytes": 3961,
       "sha256": "e45994ec5bcbc49e1041b613a9759d70ec419c089eecf28959e1d309ad656a07"
     },
+    "osworld-v2.1/README.md": {
+      "bytes": 2213,
+      "sha256": "c4a76706969666c0eff703443230533985ddf04194bc6207320b3ddc57c09e45"
+    },
+    "osworld-v2.1/inputs/opengcua/catalog.json": {
+      "bytes": 2956,
+      "sha256": "c9374402a973fcf9ab27320ff31b0e09e7a7fef32edfcbaa746b5d7b066c03ee"
+    },
+    "osworld-v2.1/inputs/opengcua/deepseek-flash-all.json": {
+      "bytes": 146789,
+      "sha256": "c8dcb0c5f0a207b0f1f4694db9ea766d24c0ccf0eb650d1e050a3778bf814b7f"
+    },
+    "osworld-v2.1/inputs/opengcua/gemini-3.8-flash_all.json": {
+      "bytes": 398342,
+      "sha256": "f69c4a022936bd12651f6f2f1779d54e8ac95d14ba6f6524d47e5f45b8b040be"
+    },
+    "osworld-v2.1/inputs/opengcua/glm-5.3-flash-all.json": {
+      "bytes": 132310,
+      "sha256": "e71c274120240b0097e2eedffc9eba880815e68778c42a82e9a942296f6fe480"
+    },
+    "osworld-v2.1/inputs/opengcua/gpt-6-astra_all.json": {
+      "bytes": 138165,
+      "sha256": "53bfdfa03059843cbfc557057a97dbb6c1634f2d57ad5ad5aa71aee62674a2dc"
+    },
+    "osworld-v2.1/inputs/opengcua/kimi-k3_all.json": {
+      "bytes": 175352,
+      "sha256": "52306e7693b603b2032e0207c7749433582bde83ab4cda770a5a79c656d76206"
+    },
+    "osworld-v2.1/inputs/opengcua/offline-tasks.json": {
+      "bytes": 922,
+      "sha256": "a14975fe0972530993d634d380ba574ecbd19b730d14716a392efe02faa62257"
+    },
+    "osworld-v2.1/inputs/opengcua/opus-5_all.json": {
+      "bytes": 145335,
+      "sha256": "7642cd61b159db69f0168c5cdd178c7f2ff4b8d685815ba14fa12b129147573f"
+    },
+    "osworld-v2.1/inputs/opengcua/qwen3.8-flash_all.json": {
+      "bytes": 134827,
+      "sha256": "661b696c45ffb4f52b4445dc7cb61c5adcd90068c327474566b13518511fc4e9"
+    },
+    "osworld-v2.1/inputs/opengcua/qwen3.8-max_all.json": {
+      "bytes": 130247,
+      "sha256": "c61c3db10594174df24ab6d668dea5ac9c7ccd6ac5beb31fc7fa00c54f2588b8"
+    },
+    "osworld-v2.1/prepare.py": {
+      "bytes": 4576,
+      "sha256": "27ebcc3bb09e9fb67a83eca5b16d9efac1cd3ab478b655ff94fcba8850343715"
+    },
+    "osworld-v2.1/results/claim-audit.json": {
+      "bytes": 16833,
+      "sha256": "68d78458b25599d3a22ca1ceb43fa26b7b0aa8621304b64696c304ea89f18e29"
+    },
     "reproduce.py": {
-      "bytes": 9867,
-      "sha256": "e4fd7361cf034c7c9eac688c90c99fab4d4f0c8385db98c2d4dd6bc6e96c7c26"
+      "bytes": 10107,
+      "sha256": "26c9a33ae62c6239601078ce3eeba11be80cdf2bdf5b12db0a9553e4525354d5"
     },
     "swe-bench-verified/inputs/costed-runs.jsonl": {
       "bytes": 3568389,
@@ -205,6 +267,7 @@
   },
   "random_seeds": {
     "deepswe_v1_1": 0,
+    "osworld_v2_1": 6201,
     "swe_bench_costed_acceptance": 4305,
     "swe_bench_equal_repository": 3303,
     "swe_bench_task_prevalence": 3302,
@@ -215,15 +278,25 @@
     "terminal_bench_task_prevalence": 1103
   },
   "reproduction_inputs": [
-    "reproduce.py",
-    "deepswe-v1.1/prepare.py",
-    "tau2-bench/prepare.py",
     "deepswe-v1.1/inputs/field-map.json",
     "deepswe-v1.1/inputs/glm-opus-per-run.csv",
     "deepswe-v1.1/inputs/kimi-per-run.csv",
     "deepswe-v1.1/inputs/task-labels.json",
     "deepswe-v1.1/inputs/task-weights.json",
     "deepswe-v1.1/inputs/tasks-v1.1.json",
+    "deepswe-v1.1/prepare.py",
+    "osworld-v2.1/inputs/opengcua/catalog.json",
+    "osworld-v2.1/inputs/opengcua/deepseek-flash-all.json",
+    "osworld-v2.1/inputs/opengcua/gemini-3.8-flash_all.json",
+    "osworld-v2.1/inputs/opengcua/glm-5.3-flash-all.json",
+    "osworld-v2.1/inputs/opengcua/gpt-6-astra_all.json",
+    "osworld-v2.1/inputs/opengcua/kimi-k3_all.json",
+    "osworld-v2.1/inputs/opengcua/offline-tasks.json",
+    "osworld-v2.1/inputs/opengcua/opus-5_all.json",
+    "osworld-v2.1/inputs/opengcua/qwen3.8-flash_all.json",
+    "osworld-v2.1/inputs/opengcua/qwen3.8-max_all.json",
+    "osworld-v2.1/prepare.py",
+    "reproduce.py",
     "swe-bench-verified/inputs/costed-runs.jsonl",
     "swe-bench-verified/inputs/equal-repository-weights.json",
     "swe-bench-verified/inputs/field-map.json",
@@ -232,6 +305,7 @@
     "swe-bench-verified/inputs/verified-runs.jsonl",
     "tau2-bench/inputs/field-map.json",
     "tau2-bench/inputs/tau2-trials.json",
+    "tau2-bench/prepare.py",
     "terminal-bench-2.0/inputs/equal-category-weights.json",
     "terminal-bench-2.0/inputs/field-map.json",
     "terminal-bench-2.0/inputs/runs.jsonl",
@@ -240,6 +314,7 @@
   ],
   "resampling_modes": {
     "deepswe_v1_1_workload": "cluster_t (repository clusters; four attempts per task/configuration)",
+    "osworld_v2_1": "paired task bootstrap on latest evaluated attempts, offline subset",
     "swe_bench_costed_acceptance": "task",
     "swe_bench_verified_workload": "task (conditional on the fixed set of 12 repositories)",
     "tau2_bench_workload": "task (conditional on three observed domains)",
