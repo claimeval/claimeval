@@ -2,6 +2,17 @@
 
 Notable changes to claimeval are recorded here.
 
+## 1.2.0 — 2026-12-17
+
+### Added
+
+- Task-weighted score summaries with bootstrap intervals for rollouts without cost data.
+- Reproducible OSWorld v2.1 ranking-claim audit across eight OpenGCUA configurations on 82 offline tasks.
+
+### Scope
+
+- OSWorld per-task dollar costs and paired baseline runs are unavailable. No cost-routing conclusions are supported.
+
 ## 1.1.0 — 2026-12-14
 
 ### Added

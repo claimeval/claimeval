@@ -5,6 +5,7 @@ from .claims import Claim, evaluate_claims
 from .compare import Scenario, compare, format_rows
 from .baselines import METHODS, run_method
 from .report import analyze, format_report, headline
+from .scores import summarize_scores
 from .workload import (
     EVIDENCE_SCHEMA,
     RoutePolicy,
@@ -26,6 +27,7 @@ from .workload import (
 )
 
 __all__ = [
+    "summarize_scores",
     "Claim",
     "evaluate_claims",
     "dominance",
