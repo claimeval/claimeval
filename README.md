@@ -149,7 +149,7 @@ claimeval claims submissions/terminal-bench/2.0 claims.json --from terminal-benc
 claimeval claims tau2_results/ claims.json --from tau2
 ```
 
-See [public benchmark results and reproduction instructions](BENCHMARK_RESULTS.md).
+See [public benchmark results and reproduction instructions](https://github.com/claimeval/claimeval/blob/main/BENCHMARK_RESULTS.md).
 
 ---
 
@@ -183,8 +183,8 @@ Version 1.1.0 adds offline category and workload comparisons, supported
 configuration recommendations, sensitivity and follow-up design analyses,
 held-out router validation, accepted-outcome cost analysis, and portable
 benchmark evidence receipts. These tools analyze saved results. See the
-[public benchmark results](BENCHMARK_RESULTS.md) and
-[reproduction guide](benchmarks/README.md) for the evidence and its limits.
+[public benchmark results](https://github.com/claimeval/claimeval/blob/main/BENCHMARK_RESULTS.md) and
+[reproduction guide](https://github.com/claimeval/claimeval/blob/main/benchmarks/README.md) for the evidence and its limits.
 
 ### Category and workload comparisons
 
@@ -303,12 +303,12 @@ For work specifically about cost–accuracy frontiers, cite:
 
 ## 📄 License
 
-MIT License. See [LICENSE](LICENSE) for details.
+MIT License. See [LICENSE](https://github.com/claimeval/claimeval/blob/main/LICENSE) for details.
 
 ## Orca Harness Advisor
 
-The [ClaimEval Harness Advisor](integrations/orca/README.md) compares harness success, cost and latency for a fixed model and reasoning effort using matched public benchmark trials. It can launch supported recommendations in Orca after an explicit action. Add this repository as a custom catalog in Orca Settings → Plugins.
+The [ClaimEval Harness Advisor](https://github.com/claimeval/claimeval/blob/main/integrations/orca/README.md) compares harness success, cost and latency for a fixed model and reasoning effort using matched public benchmark trials. It can launch supported recommendations in Orca after an explicit action. Add this repository as a custom catalog in Orca Settings → Plugins.
 
-[Open the advisor in Orca](https://orca.dev/plugins/claimeval.claimeval-harness-advisor?catalog=https%3A%2F%2Fgithub.com%2Fclaimeval%2Fclaimeval.git) · [Plugin guide](integrations/orca/README.md)
+[Open the advisor in Orca](https://orca.dev/plugins/claimeval.claimeval-harness-advisor?catalog=https%3A%2F%2Fgithub.com%2Fclaimeval%2Fclaimeval.git) · [Plugin guide](https://github.com/claimeval/claimeval/blob/main/integrations/orca/README.md)
 
 Existing installations from the former claimeval-orca catalog or Git URL must be removed and reinstalled from this catalog to receive future updates.
