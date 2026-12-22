@@ -301,3 +301,11 @@ For work specifically about cost–accuracy frontiers, cite:
 ## 📄 License
 
 MIT License. See [LICENSE](LICENSE) for details.
+
+## Orca Harness Advisor
+
+Compare harness success, cost and latency for a fixed model and reasoning effort using public benchmark trials. Add this repository as a custom catalog in Orca Settings → Plugins.
+
+[Open the advisor in Orca](https://orca.dev/plugins/claimeval.claimeval-harness-advisor?catalog=https%3A%2F%2Fgithub.com%2Fclaimeval%2Fclaimeval.git) · [Plugin guide](integrations/orca/README.md)
+
+Existing installations from the former claimeval-orca catalog or Git URL must be removed and reinstalled from this catalog to receive future updates.

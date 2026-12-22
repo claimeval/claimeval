@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-catalog.v2.schema.json",
+  "catalogVersion": 2,
+  "name": "ClaimEval Plugins",
+  "owner": "claimeval",
+  "plugins": [
+    {
+      "id": "claimeval.claimeval-harness-advisor",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/claimeval/claimeval.git",
+        "ref": "orca-advisor-v0.4.1",
+        "path": "integrations/orca"
+      },
+      "description": "Compare coding harnesses using matched benchmark results in Orca.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.4.1",
+          "commit": "e19f0b9eb63382acca878c53d17711a930c396f4",
+          "contentHash": "ed51bdf947c0e5e7e7eb31c6c1f022f63d7b85ec87736365f5458190e0c924fd",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.314",
+          "name": "claimeval Harness Advisor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Harness Advisor"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "terminal:send"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/claimeval/claimeval"
+        }
+      ]
+    }
+  ]
+}
