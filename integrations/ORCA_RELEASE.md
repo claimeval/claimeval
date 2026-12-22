@@ -15,8 +15,9 @@ The Orca workflow validates the tree against the catalog pin and publishes
 the namespaced tag after merge. Preserve the pinned commit in main's
 history by merging with a merge commit. Tags are immutable.
 
-After the merge and successful validation, tag the merged main commit
-`vX.Y.Z` to publish the Python package to PyPI. Verify both releases.
+After the merge, a change to `pyproject.toml` creates the Python tag and
+runs the PyPI publishing workflow. The publishing environment may require
+approval. Verify both releases.
 The namespaced catalog tag supports custom catalog installation. Community
 marketplace indexing and migration remain subject to Orca's indexer and
 maintainer support.
