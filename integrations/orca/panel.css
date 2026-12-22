@@ -1,0 +1,35 @@
+:root { color-scheme: light dark; font: 13px/1.5 system-ui, sans-serif; }
+body { margin: 0; color: CanvasText; background: Canvas; }
+main { max-width: 880px; margin: auto; padding: 18px; }
+h1, h2 { line-height: 1.2; margin: 0 0 8px; }
+h1 { font-size: 20px; }
+h2 { font-size: 17px; }
+p { margin: 0 0 14px; }
+form { display: grid; gap: 12px; }
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+label { display: grid; gap: 4px; font-weight: 600; }
+label small { font-weight: normal; }
+input, textarea, select, button { font: inherit; border: 1px solid GrayText; border-radius: 5px; padding: 7px; }
+input, textarea, select { min-width: 0; background: Field; color: FieldText; }
+button { justify-self: start; cursor: pointer; }
+button[type="submit"] { color: HighlightText; background: Highlight; border-color: Highlight; }
+button:disabled { opacity: .6; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+details { padding: 8px 0; }
+summary { cursor: pointer; font-weight: 600; }
+details label { margin-top: 8px; }
+#status { margin-top: 12px; white-space: pre-line; overflow-wrap: anywhere; }
+#evidence { border-top: 1px solid GrayText; padding-top: 16px; }
+.scroll { overflow: auto; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0 14px; }
+th, td { padding: 6px 8px; text-align: left; border-bottom: 1px solid GrayText; }
+th { white-space: nowrap; }
+tr[data-selected] { font-weight: 650; }
+[hidden] { display: none !important; }
+
+#example { margin-bottom: 14px; }
+
+fieldset { border: 1px solid GrayText; border-radius: 5px; min-width: 0; margin: 0; padding: 8px; }
+legend { font-weight: 600; }
+.board-actions { margin: 8px 0; }
+#board-detail { margin-bottom: 0; }

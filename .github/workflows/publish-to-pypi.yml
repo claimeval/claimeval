@@ -9,7 +9,24 @@ permissions:
   contents: read
 
 jobs:
+  package-check:
+    runs-on: ubuntu-latest
+    outputs:
+      python-package: ${{ steps.check.outputs.python-package }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: check
+        name: Identify Python release tags
+        run: |
+          if [ -f pyproject.toml ]; then
+            echo "python-package=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "python-package=false" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: package-check
+    if: needs.package-check.outputs.python-package == 'true'
     name: Build and validate distributions
     runs-on: ubuntu-latest
     steps:
