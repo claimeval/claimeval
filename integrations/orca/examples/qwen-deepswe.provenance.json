@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c63b5d2e2ecf0be40b512981e3a3448843b146291535c667c966b4bca6ff7ba6",
+  "metadata_sha256": "bae967f6472943564c3fc5232fba3c8e0ac465c1be5ccf9dd4895d4ee9df6242",
+  "example_sha256": "fba92cc8821f0c9040b853dc831a86e1a5645b9db1d1365ab4eb39993e53f458",
+  "generator": "benchmarks/hub-native-harness-audit/export_orca_example.py"
+}

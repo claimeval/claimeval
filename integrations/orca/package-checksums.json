@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "files": {
+    "LICENSE": "444b26a57ac58a500b5feaa3ce47baa93ff2a703005e36d420317921ad17fd72",
+    "README.md": "9b301e829da13f1528f985a0096094b3dd937e8defdea03552fe6d001b753030",
+    "advisor.mjs": "6cb043c4a9ee7cdfbab3dcb230fe9f6af513cbef9133a837cf24771aadfb4d36",
+    "claude-task.mjs": "af983f5895135f439e2e7bb9110f73fe6a312e69ef0a5cface9f0d120e12d475",
+    "codex-server.mjs": "f9804296e15dfdc9c2e97ee0ffa3afeeaa6d478f37d4759d355de51fd6229ba4",
+    "codex-task.mjs": "44c0f6346f771b9086f288ce000caf31eebd87b4adb65f6a2ee3eeb50e4c5235",
+    "dsh-task.mjs": "c28bab0ac7e5c702ccfffac30e37efda4f24872373d221da9ea0042f0404803c",
+    "examples/ASTRA-LICENSE": "e56fbb5b3d95756f3fa1cfefa24732ec79f18ece1ad08a4e79e00df57e8b198c",
+    "examples/ASTRA.md": "27eb8c28090d4064b1d3272513b2aec9efb1f2c288f649c04aae3950f410c8a6",
+    "examples/LICENSE-APACHE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "examples/README.md": "57319186d8f5098245a88c281ed4648614b2402eb575c3b9a0f2c9acacb6bc7e",
+    "examples/astra-terminal.csv": "8c278811db792e9e3f33059bcfac5d0ab41a138bc0de23682cbeb09b571f04a0",
+    "examples/qwen-deepswe.csv": "fba92cc8821f0c9040b853dc831a86e1a5645b9db1d1365ab4eb39993e53f458",
+    "examples/qwen-deepswe.provenance.json": "041f98f943e19595d9a8988a93f772a5db9253abead7706d8a10500625d078e9",
+    "leaderboard.mjs": "7dd423ffebf1430ade6a62c80b0d291331b69b49b9bd3f531c0018da62820086",
+    "opencode-task.mjs": "1c509e579cb8b73dba3db0911d26bb862599b2c9a1db30b5532f41a8c3ca97ed",
+    "orca-plugin.json": "8e9858ca9737855371855548e7c049c04607279f546e72a06ba773d6d27d9a04",
+    "panel.css": "f79db72fc37d942dd3f1a8fdd152c047986fcc6367d9daaf79b8dd9421f9e760",
+    "panel.html": "286521ac02994238db91d65368b9408d657fbac113f456daf34d41fa0c1b254b",
+    "panel.mjs": "96bd82ec6e284d4cec41f89f27c7961de8694149c4f7cff6b156d4059d251f13",
+    "process-tree.mjs": "878548c6de0a5862daf500b4b992b09a7c26ab9e748b23cfb8cf7f43cb445a58",
+    "provider-config.mjs": "715b35dfe8447ab1e3ca7ec15621d2ceacfaded22196daa1c30aeedd7dab6ebe",
+    "task-groups.json": "1c2d8383659e4fefa22c59a8af72b613b7f3513bee757a0453bbc47e2289ff7b",
+    "task-prompt.mjs": "d15892cf5a386073447397df419a402f6d84bcaf427cdd5732abb7717f85d2ec",
+    "worker.mjs": "16d1b93d1a52d94117c0abf5e71725cdad2a1cca9888c6a69dc91a9f60d5ce7e"
+  }
+}

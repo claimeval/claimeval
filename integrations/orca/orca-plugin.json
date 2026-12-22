@@ -1,0 +1,33 @@
+{
+  "manifestVersion": 2,
+  "execution": "trusted-worker",
+  "id": "claimeval-harness-advisor",
+  "name": "claimeval Harness Advisor",
+  "version": "0.4.0",
+  "publisher": "claimeval",
+  "description": "Compare coding harnesses on matched public benchmark trials and launch a supported recommendation in Orca.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.314"
+  },
+  "pluginApi": 1,
+  "main": "worker.mjs",
+  "contributes": {
+    "panels": [
+      {
+        "id": "advisor",
+        "title": "Harness Advisor",
+        "icon": "blocks",
+        "entry": "panel.html"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "storage:own"
+    }
+  ]
+}
