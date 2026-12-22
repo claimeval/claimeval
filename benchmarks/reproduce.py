@@ -162,6 +162,12 @@ def main() -> int:
         run([sys.executable, "benchmarks/osworld-v2.1/prepare.py", "--output", str(osworld_output)])
         print("generated osworld-v2.1/results/claim-audit.json")
 
+        public_command = [sys.executable, "benchmarks/public_agent_audit.py", "--write"]
+        if generated is not None:
+            public_command += ["--output-dir", str(generated)]
+        run(public_command)
+        print("generated public agent score audits")
+
         for dataset, filename, arguments in jobs:
             output = result_path(dataset, filename)
             run([sys.executable, "-m", "claimeval", *arguments], output)

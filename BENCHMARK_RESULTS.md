@@ -10,6 +10,21 @@ This is a retrospective analysis of published per-task agent results. No new mod
 | OSWorld v2.1 / OpenGCUA | 8 configurations, 82 shared offline tasks; latest evaluated attempt per task | GPT-6 Astra leads the reconstructed scores at 75.74%, with 93.21% bootstrap support for top rank. 19 of 29 table-derived claims clear 0.90 support, including the top-rank claim. Several reconstructed scores differ from the paper's table. Per-task dollar costs and paired baseline results are unavailable. |
 | DeepSWE v1.1 | 33 tasks, 4 attempts per configuration; 2 separate public studies | Kimi K3 high had the highest Kimi-study pass rate (57.6%; 95% interval 45.6%–69.9%). Mean cost was $2.30 per attempt using shared billed cost or $16.41 using estimated solo cost. The cost bases are reported separately. |
 
+## Additional score-only audits
+
+| Benchmark | Matched tasks | Highest observed score |
+|---|---:|---|
+| BFCL v4 simple Python | 400 | Claude Sonnet 4.5 FC, 97.75% |
+| WebArena | 85 | Claude 3.7 Sonnet, 50.59% |
+| WorkArena | 118 | Claude 3.7 Sonnet, 28.81% |
+| AssistantBench | 33 | GPT-4o, 15.15% |
+
+The last three use expert labels from the same AgentRewardBench sample.
+These are observed subset scores, not full leaderboard scores. Costs and
+latency are unavailable in the extracts. See the
+[selection and reproduction guide](benchmarks/public-agent-audits.md)
+and per-family reports for intervals and pairwise support.
+
 Where shown, intervals describe uncertainty under the specified task and repository resampling designs. τ² task-bootstrap results are conditional on its three observed domains; they do not generalize to unseen domains. This is a historical text leaderboard snapshot, not a result comparable directly with τ-bench 2.0. None of these intervals establishes performance on new benchmarks, newer model versions, or deployment workloads. The results support reporting cost and uncertainty; they do not validate a general-purpose model router.
 
 ## Reproduce

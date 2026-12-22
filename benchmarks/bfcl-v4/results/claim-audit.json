@@ -1,0 +1,101 @@
+{
+  "benchmark": "bfcl-v4",
+  "bootstrap_replicates": 2000,
+  "common_tasks": 400,
+  "cost_and_latency": "Unavailable in the extracted graded records.",
+  "excluded_ambiguous_cells": 0,
+  "limitations": [
+    "Conditional on the observed matched subset; not a full leaderboard reproduction.",
+    "Task bootstrap measures task-sampling variation, not repeated agent-run variation.",
+    "Bootstrap support is not a posterior probability or a guarantee of future performance.",
+    "Pairwise checks are unadjusted for multiple comparisons.",
+    "Repeated annotations are collapsed by agreement, not independent runs."
+  ],
+  "pairwise_claims": [
+    {
+      "bootstrap_support": 1.0,
+      "comparators": [
+        "gemini-2.5-flash-FC"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "claude-sonnet-4-5-20250929-FC > gemini-2.5-flash-FC",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 1.0,
+      "subject": "claude-sonnet-4-5-20250929-FC",
+      "subject_acc": 0.9775,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 1.0,
+      "comparators": [
+        "gpt-4.1-2025-04-14-FC"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "claude-sonnet-4-5-20250929-FC > gpt-4.1-2025-04-14-FC",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 1.0,
+      "subject": "claude-sonnet-4-5-20250929-FC",
+      "subject_acc": 0.9775,
+      "supported": true
+    }
+  ],
+  "repeated_annotation_rows": 0,
+  "scope": "matched observed task subset",
+  "score_summary": {
+    "bootstrap_replicates": 2000,
+    "configurations": {
+      "claude-sonnet-4-5-20250929-FC": {
+        "best_run_per_task_mean": 0.9775,
+        "full_score_rate_task_weighted": 0.9775,
+        "mean_task_score": 0.9775,
+        "runs": 400,
+        "runs_per_task": {
+          "1": 400
+        },
+        "score_interval_95": [
+          0.9625,
+          0.99
+        ],
+        "tasks": 400
+      },
+      "gemini-2.5-flash-FC": {
+        "best_run_per_task_mean": 0.91,
+        "full_score_rate_task_weighted": 0.91,
+        "mean_task_score": 0.91,
+        "runs": 400,
+        "runs_per_task": {
+          "1": 400
+        },
+        "score_interval_95": [
+          0.88,
+          0.9375
+        ],
+        "tasks": 400
+      },
+      "gpt-4.1-2025-04-14-FC": {
+        "best_run_per_task_mean": 0.91,
+        "full_score_rate_task_weighted": 0.91,
+        "mean_task_score": 0.91,
+        "runs": 400,
+        "runs_per_task": {
+          "1": 400
+        },
+        "score_interval_95": [
+          0.88,
+          0.9375
+        ],
+        "tasks": 400
+      }
+    },
+    "kind": "task_score_summary",
+    "resampling": "paired task bootstrap of observed task means",
+    "schema_version": 1
+  },
+  "seed": 7311,
+  "source_rows": 1200,
+  "support_threshold": 0.9,
+  "unique_task_config_cells": 1200,
+  "valid_cells_outside_common_tasks": 0
+}

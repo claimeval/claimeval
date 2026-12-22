@@ -1,29 +1,22 @@
-# Orca releases
+# Coordinated releases
 
-The self-contained plugin lives in `integrations/orca`. The root
-`orca-catalog.json` points to a pinned commit in this repository.
+The Python package and Orca plugin share a semantic version. Python releases
+use `vX.Y.Z`. Orca catalog releases use `orca-advisor-vX.Y.Z` so the two
+tags can refer to different trees.
 
-After changing the plugin, bump its manifest version and update
-`package-checksums.json` for the changed files. Validate the plugin and run its
-tests. Create a release snapshot commit containing the plugin and publish an
-immutable tag for that commit. Generate the catalog entry from that snapshot
-with `orca plugin release-entry integrations/orca --json`. Set the catalog
-source ref to the release tag and retain the generated commit and content hash.
-Validate `orca-catalog.json` and verify the tagged plugin tree matches the
-plugin tree in the proposed change. Keep published tags immutable.
+For a release, update `pyproject.toml`, `claimeval/__init__.py`, and
+`integrations/orca/orca-plugin.json`. Refresh the plugin checksum manifest.
+Commit the plugin changes first. Pin `orca-catalog.json` to that commit,
+set the source ref to the namespaced tag and compute the plugin tree hash
+using Orca's release-entry command. The catalog source path remains
+`integrations/orca`.
 
-GitHub Actions validates the plugin on pull requests. After a change lands on
-main, the Orca workflow publishes a plugin-only snapshot tagged `v<version>`.
-Bump the manifest version and refresh checksums when plugin files change.
-The community directory discovers public repositories with the `orca-plugin`
-topic and a matching version tag. The repository topic is set once by a
-maintainer. The workflow refuses to overwrite a version tag with different
-content. Python releases use their own tagged commits containing
-`pyproject.toml`.
+The Orca workflow validates the tree against the catalog pin and publishes
+the namespaced tag after merge. Preserve the pinned commit in main's
+history by merging with a merge commit. Tags are immutable.
 
-The custom catalog remains available separately and uses its pinned release
-tag and hash as described above.
-
-Existing installations tied to the former repository require reinstalling
-from this catalog. Orca does not automatically move an installed plugin
-between catalogs.
+After the merge and successful validation, tag the merged main commit
+`vX.Y.Z` to publish the Python package to PyPI. Verify both releases.
+The namespaced catalog tag supports custom catalog installation. Community
+marketplace indexing and migration remain subject to Orca's indexer and
+maintainer support.
