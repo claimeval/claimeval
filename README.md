@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/claimeval/claimeval/main/assets/claimeval-mark.png" width="112" height="112" alt="ClaimEval logo">
+</p>
+
 # claimeval
 
 [![PyPI version](https://img.shields.io/pypi/v/claimeval)](https://pypi.org/project/claimeval/)
@@ -178,9 +182,8 @@ Version 1.2.0 adds cost-free task-score summaries and a reproducible OSWorld v2.
 Version 1.1.0 adds offline category and workload comparisons, supported
 configuration recommendations, sensitivity and follow-up design analyses,
 held-out router validation, accepted-outcome cost analysis, and portable
-benchmark evidence receipts. These tools analyze saved results; they do not
-dispatch tasks, enforce a live budget, or establish a generally useful coding
-router. See the [public benchmark results](BENCHMARK_RESULTS.md) and
+benchmark evidence receipts. These tools analyze saved results. See the
+[public benchmark results](BENCHMARK_RESULTS.md) and
 [reproduction guide](benchmarks/README.md) for the evidence and its limits.
 
 ### Category and workload comparisons
@@ -304,7 +307,7 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ## Orca Harness Advisor
 
-Compare harness success, cost and latency for a fixed model and reasoning effort using public benchmark trials. Add this repository as a custom catalog in Orca Settings → Plugins.
+The [ClaimEval Harness Advisor](integrations/orca/README.md) compares harness success, cost and latency for a fixed model and reasoning effort using matched public benchmark trials. It can launch supported recommendations in Orca after an explicit action. Add this repository as a custom catalog in Orca Settings → Plugins.
 
 [Open the advisor in Orca](https://orca.dev/plugins/claimeval.claimeval-harness-advisor?catalog=https%3A%2F%2Fgithub.com%2Fclaimeval%2Fclaimeval.git) · [Plugin guide](integrations/orca/README.md)
 
