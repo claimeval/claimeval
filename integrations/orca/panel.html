@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harness Advisor</title>
+  <link rel="stylesheet" href="./panel.css">
+  <script type="module" src="./panel.mjs"></script>
+</head>
+<body>
+<main>
+  <h1>Harness Advisor</h1>
+  <p>Compare harnesses from recorded trials and launch with the evaluated model and effort.</p>
+  <button id="example" type="button">Try the public Qwen example</button>
+  <button id="astra-example" type="button">Try the public Astra example</button>
+  <form id="analyze">
+    <label>Evidence source
+      <select name="source">
+        <option value="leaderboard">Public Harness Leaderboard</option>
+        <option value="local">Local trial file</option>
+      </select>
+    </label>
+    <fieldset id="leaderboard-fields">
+      <legend>Public leaderboard</legend>
+      <div class="grid">
+        <label>Model<select id="board-model" required></select></label>
+        <label>Reasoning effort<select id="board-effort" required></select></label>
+        <label>Benchmark<select id="board-benchmark" required></select></label>
+      </div>
+      <div class="actions board-actions"><button type="button" id="reload-board">Refresh leaderboard</button></div>
+      <p id="board-detail"></p>
+    </fieldset>
+    <fieldset id="local-fields" hidden disabled>
+      <legend>Local trials</legend>
+      <label>Local trial CSV or CSV.gz<input name="path" required placeholder="/path/to/trials.csv.gz"></label>
+      <div class="grid">
+        <label>Evaluated model ID<input name="model" required placeholder="Qwen/Qwen4-35B-A3B-FP8"></label>
+        <label>Reasoning effort<input name="effort" required value="high"></label>
+        <label>Benchmark<input name="benchmark" required placeholder="deep-swe"></label>
+      </div>
+    </fieldset>
+    <div class="grid">
+      <label>Candidate harnesses<input name="harnesses" placeholder="All in the selected cohort"></label>
+      <label>Allowed success loss, percentage points<input name="maxLoss" type="number" min="0" max="100" step="any" value="2"></label>
+      <label>Mean latency limit, seconds<input name="maxSeconds" type="number" min="0" step="any" placeholder="No limit"></label>
+      <label>Mean cost limit, USD per task<input name="maxCost" type="number" min="0" step="any" placeholder="No limit"></label>
+      <label>Rank eligible harnesses by
+        <select name="objective">
+          <option value="cost_per_attempt">Cost per attempt</option>
+          <option value="cost_per_success">Cost per success</option>
+        </select>
+      </label>
+    </div>
+    <label><input name="allowIncomplete" type="checkbox"> Allow scored-only recommendations with incomplete coverage</label>
+    <div class="actions"><button type="submit">Analyze trials</button><button type="button" id="refresh" hidden>Recompute</button></div>
+  </form>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="evidence" hidden aria-labelledby="recommendation">
+    <h2 id="recommendation"></h2>
+    <p id="coverage"></p>
+    <p id="coverage-warning" role="note"></p>
+    <details open>
+      <summary>Comparison</summary>
+      <p>Paired lower bounds show the success difference from the observed quality leader, in percentage points. Cost per success divides mean attempt cost by the success rate, including failed attempts. It is undefined when no attempts succeed. Ranking uses the selected cost objective after the quality gate. Optional cost and time caps use one-sided bootstrap upper bounds across candidates.</p>
+      <div class="scroll">
+      <table>
+        <thead><tr><th>Harness</th><th>Success</th><th>Paired lower bound</th><th>Cost/attempt · per success</th><th>Mean time</th><th>Eligibility</th></tr></thead>
+        <tbody id="candidates"></tbody>
+      </table>
+      </div>
+    </details>
+    <details>
+      <summary>Decision record</summary>
+      <p>Copy this record with the source data to reproduce the comparison. It contains no local file path or launch ticket.</p>
+      <pre id="decision-record" tabindex="0"></pre>
+    </details>
+    <form id="launch" hidden>
+      <p id="launch-provider-note"></p>
+      <p role="note">Codex uses workspace-write sandboxing and on-request approvals. Claude Code allows Read, Edit, Write, Glob and Grep only, without Bash, and stops after 30 turns.</p>
+      <label>Local Orca worktree path <small>(optional)</small><input name="workspace" placeholder="Current worktree"></label>
+      <label>Initial task prompt<textarea name="prompt" rows="3" required></textarea></label>
+      <button type="submit">Launch recommended harness</button>
+    </form>
+    <p id="unavailable"></p>
+  </section>
+</main>
+</body>
+</html>
