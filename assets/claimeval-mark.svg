@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">ClaimEval</title>
+  <path fill="#034858" d="M22 88c-8 0-11-5-7-12l27-50c5-9 12-14 23-14h37c7 0 9 4 5 10L87 54c-4 8-10 12-20 12h-9c-8 0-14 4-18 11l-6 11H22Z"/>
+  <path fill="#00B9A5" d="M38 112c-8 0-11-4-7-11l14-20c4-8 11-12 20-12h9c9 0 15-4 19-12l6-11h11c8 0 10 4 7 11L97 98c-5 9-12 14-23 14H38Z"/>
+</svg>
