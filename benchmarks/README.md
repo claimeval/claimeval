@@ -25,6 +25,7 @@ output byte-for-byte:
 python benchmarks/reproduce.py --check
 ```
 
+The additional annotation audits require network access to their pinned source.
 The normalization scripts write intermediate files under `/tmp`; the committed
 source snapshots remain unchanged. All committed benchmark inputs and reports
 are listed with byte counts and SHA-256 digests in [`manifest.json`](manifest.json).
@@ -38,6 +39,13 @@ are listed with byte counts and SHA-256 digests in [`manifest.json`](manifest.js
 | [τ²-Bench](tau2-bench/) | 15,190 public S3 trial records from 43 source files; 14 configurations cover all 278 domain/task pairs, plus a telecom-only ablation | Task-prevalence, equal-domain, and telecom-ablation results |
 | [OSWorld v2.1](osworld-v2.1/) | 8 OpenGCUA configurations, 82 shared offline tasks; all 108-task run indexes retained | Published ranking and pairwise claim audits |
 | [DeepSWE v1.1](deepswe-v1.1/) | Public per-run CSVs and official task/repository metadata; two studies with four attempts per task/configuration | Four reports separating the two studies and two cost attributions |
+| [BFCL v4](bfcl-v4/) | 400 simple Python tasks, 3 configurations | Score-only paired claim audit |
+| [WebArena](webarena/) | 85 matched tasks, 4 configurations | Expert-label paired claim audit |
+| [WorkArena](workarena/) | 118 matched tasks, 4 configurations | Expert-label paired claim audit |
+| [AssistantBench](assistantbench/) | 33 matched tasks, 4 configurations | Expert-label paired claim audit |
+
+See [additional public score audits](public-agent-audits.md) for source
+selection, limitations and upstream verification.
 
 ## Provenance and interpretation
 

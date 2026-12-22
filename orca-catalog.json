@@ -9,7 +9,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/claimeval/claimeval.git",
-        "ref": "orca-advisor-v0.4.1",
+        "ref": "orca-advisor-v1.3.0",
         "path": "integrations/orca"
       },
       "description": "Compare coding harnesses using matched benchmark results in Orca.",
@@ -18,9 +18,9 @@
       ],
       "releases": [
         {
-          "version": "0.4.1",
-          "commit": "1d6998e7980b4212e4a2bc7de7d0929c170a5e9a",
-          "contentHash": "ed51bdf947c0e5e7e7eb31c6c1f022f63d7b85ec87736365f5458190e0c924fd",
+          "version": "1.3.0",
+          "commit": "f785832c5133062da380b064d8fd85665c3375b9",
+          "contentHash": "770f43b58ffc3508715ab6731c74db38436542c2ae5e2d6e5dbeceaac5300a19",
           "execution": "trusted-worker",
           "minimumOrca": "1.4.314",
           "name": "claimeval Harness Advisor",

@@ -7,12 +7,16 @@ on:
       - 'tests/orca-advisor.test.mjs'
       - '.github/scripts/publish-orca.sh'
       - '.github/workflows/publish-orca.yml'
+      - 'orca-catalog.json'
+      - 'pyproject.toml'
   push:
     branches: [main]
     paths:
       - 'integrations/orca/**'
       - '.github/scripts/publish-orca.sh'
       - '.github/workflows/publish-orca.yml'
+      - 'orca-catalog.json'
+      - 'pyproject.toml'
   workflow_dispatch:
 
 permissions:
@@ -27,6 +31,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

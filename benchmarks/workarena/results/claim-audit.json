@@ -1,0 +1,171 @@
+{
+  "benchmark": "workarena",
+  "bootstrap_replicates": 2000,
+  "common_tasks": 118,
+  "cost_and_latency": "Unavailable in the extracted graded records.",
+  "excluded_ambiguous_cells": 0,
+  "limitations": [
+    "Conditional on the observed matched subset; not a full leaderboard reproduction.",
+    "Task bootstrap measures task-sampling variation, not repeated agent-run variation.",
+    "Bootstrap support is not a posterior probability or a guarantee of future performance.",
+    "Pairwise checks are unadjusted for multiple comparisons.",
+    "Repeated annotations are collapsed by agreement, not independent runs."
+  ],
+  "pairwise_claims": [
+    {
+      "bootstrap_support": 0.9685,
+      "comparators": [
+        "GenericAgent-gpt-4o-2024-11-20"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "GenericAgent-anthropic_claude-3.7-sonnet > GenericAgent-gpt-4o-2024-11-20",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.9685,
+      "subject": "GenericAgent-anthropic_claude-3.7-sonnet",
+      "subject_acc": 0.288135593220339,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.989,
+      "comparators": [
+        "GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "GenericAgent-anthropic_claude-3.7-sonnet > GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.989,
+      "subject": "GenericAgent-anthropic_claude-3.7-sonnet",
+      "subject_acc": 0.288135593220339,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.999,
+      "comparators": [
+        "GenericAgent-meta-llama_Llama-3.3-70B-Instruct"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "GenericAgent-anthropic_claude-3.7-sonnet > GenericAgent-meta-llama_Llama-3.3-70B-Instruct",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.999,
+      "subject": "GenericAgent-anthropic_claude-3.7-sonnet",
+      "subject_acc": 0.288135593220339,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.8005,
+      "comparators": [
+        "GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "GenericAgent-gpt-4o-2024-11-20 > GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.8005,
+      "subject": "GenericAgent-gpt-4o-2024-11-20",
+      "subject_acc": 0.23728813559322035,
+      "supported": false
+    },
+    {
+      "bootstrap_support": 0.991,
+      "comparators": [
+        "GenericAgent-meta-llama_Llama-3.3-70B-Instruct"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "GenericAgent-gpt-4o-2024-11-20 > GenericAgent-meta-llama_Llama-3.3-70B-Instruct",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.991,
+      "subject": "GenericAgent-gpt-4o-2024-11-20",
+      "subject_acc": 0.23728813559322035,
+      "supported": true
+    },
+    {
+      "bootstrap_support": 0.888,
+      "comparators": [
+        "GenericAgent-meta-llama_Llama-3.3-70B-Instruct"
+      ],
+      "holds_at_point_estimate": true,
+      "id": "GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct > GenericAgent-meta-llama_Llama-3.3-70B-Instruct",
+      "kind": "pairwise",
+      "mode": "task",
+      "probability": 0.888,
+      "subject": "GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct",
+      "subject_acc": 0.211864406779661,
+      "supported": false
+    }
+  ],
+  "repeated_annotation_rows": 3,
+  "scope": "matched observed task subset",
+  "score_summary": {
+    "bootstrap_replicates": 2000,
+    "configurations": {
+      "GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct": {
+        "best_run_per_task_mean": 0.211864406779661,
+        "full_score_rate_task_weighted": 0.211864406779661,
+        "mean_task_score": 0.211864406779661,
+        "runs": 118,
+        "runs_per_task": {
+          "1": 118
+        },
+        "score_interval_95": [
+          0.1440677966101695,
+          0.288135593220339
+        ],
+        "tasks": 118
+      },
+      "GenericAgent-anthropic_claude-3.7-sonnet": {
+        "best_run_per_task_mean": 0.288135593220339,
+        "full_score_rate_task_weighted": 0.288135593220339,
+        "mean_task_score": 0.288135593220339,
+        "runs": 118,
+        "runs_per_task": {
+          "1": 118
+        },
+        "score_interval_95": [
+          0.211864406779661,
+          0.3728813559322034
+        ],
+        "tasks": 118
+      },
+      "GenericAgent-gpt-4o-2024-11-20": {
+        "best_run_per_task_mean": 0.23728813559322035,
+        "full_score_rate_task_weighted": 0.23728813559322035,
+        "mean_task_score": 0.23728813559322035,
+        "runs": 118,
+        "runs_per_task": {
+          "1": 118
+        },
+        "score_interval_95": [
+          0.16101694915254236,
+          0.3220338983050847
+        ],
+        "tasks": 118
+      },
+      "GenericAgent-meta-llama_Llama-3.3-70B-Instruct": {
+        "best_run_per_task_mean": 0.17796610169491525,
+        "full_score_rate_task_weighted": 0.17796610169491525,
+        "mean_task_score": 0.17796610169491525,
+        "runs": 118,
+        "runs_per_task": {
+          "1": 118
+        },
+        "score_interval_95": [
+          0.11016949152542373,
+          0.2457627118644068
+        ],
+        "tasks": 118
+      }
+    },
+    "kind": "task_score_summary",
+    "resampling": "paired task bootstrap of observed task means",
+    "schema_version": 1
+  },
+  "seed": 7311,
+  "source_rows": 475,
+  "support_threshold": 0.9,
+  "unique_task_config_cells": 472,
+  "valid_cells_outside_common_tasks": 0
+}

@@ -75,7 +75,7 @@ sys.modules["claimeval.report"] = analysis.report
 sys.modules["claimeval.simulate"] = import_module(".sim.simulate", __name__)
 sys.modules["claimeval.coverage"] = import_module(".sim.coverage", __name__)
 
-__version__ = "1.2.0"
+__version__ = "1.3.0"
 
 __all__ = [
     "core",
