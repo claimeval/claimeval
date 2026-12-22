@@ -8,6 +8,7 @@ on:
       - "v*"
     paths:
       - "pyproject.toml"
+      - "assets/claimeval-mark.png"
 
 permissions:
   contents: read
@@ -25,14 +26,26 @@ jobs:
           fetch-depth: 0
       - id: check
         name: Identify Python release tags
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
           if [ "${GITHUB_REF}" = "refs/heads/main" ]; then
             version=$(python -c 'import tomllib; print(tomllib.load(open("pyproject.toml", "rb"))["project"]["version"])')
             tag="v$version"
             if git rev-parse --verify --quiet "refs/tags/$tag" >/dev/null; then
-              if [ "$(git rev-parse "$tag^{commit}")" != "$GITHUB_SHA" ]; then
-                echo "python-package=false" >> "$GITHUB_OUTPUT"
-                exit 0
+              old=$(git rev-parse "$tag^{commit}")
+              if [ "$old" != "$GITHUB_SHA" ]; then
+                # One-time recovery for the unpublished 1.3.0 logo release.
+                if [ "$version" != "1.3.0" ] || [ -z "$BEFORE" ] ||
+                   ! git diff --name-only "$BEFORE" "$GITHUB_SHA" -- assets/claimeval-mark.png | grep -Fxq assets/claimeval-mark.png; then
+                  echo "python-package=false" >> "$GITHUB_OUTPUT"
+                  exit 0
+                fi
+                git merge-base --is-ancestor "$old" "$GITHUB_SHA"
+                status=$(curl -sS -o /dev/null -w '%{http_code}' "https://pypi.org/pypi/claimeval/$version/json")
+                [ "$status" = "404" ] || { echo "Refusing to move a published or unverifiable tag"; exit 1; }
+                git tag -f "$tag" "$GITHUB_SHA"
+                git push --force-with-lease="refs/tags/$tag:$old" origin "refs/tags/$tag"
               fi
             else
               git tag "$tag" "$GITHUB_SHA"
